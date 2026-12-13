@@ -1,0 +1,3157 @@
+<!DOCTYPE html>
+<html lang="en">
+ <head>
+  <meta charset="utf-8"/>
+  <meta content="width=device-width, initial-scale=1.0" name="viewport"/>
+  <title>
+   NATI | Nethawk Aviation Training Institute
+  </title>
+  <meta name="referrer" content="strict-origin-when-cross-origin"/>
+  <meta content="Nethawk Aviation Training Institute (NATI) - Premier aviation training institution in Nigeria bridging traditional manned aviation and advanced Unmanned Aircraft Systems (UAS)." name="description"/>
+  <link href="/academy/assets/oneleague/nati-logo-colored.png" rel="icon" type="image/png"/>
+  <link href="/academy/css/oneleague.css" rel="stylesheet"/>
+  <style>
+   /* Replica enhancements and polish */
+    html, body {
+      margin: 0;
+      padding: 0;
+      background: #000;
+      color: #fff;
+      font-family: Futura, -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, sans-serif;
+      scroll-behavior: smooth;
+    }
+    .one-league__header-logo {
+      height: 36px;
+      max-width: 190px;
+      width: auto;
+      object-fit: contain;
+      transition: opacity 0.2s ease;
+    }
+    .one-league__header-logo:hover {
+      opacity: 0.85;
+    }
+    /* Faculty & Mentors Section Styling */
+    .one-league__mentors {
+      position: relative !important;
+      padding: 0 0 5rem 0 !important;
+      background: #000 !important;
+      overflow: hidden !important;
+      width: 100% !important;
+    }
+    .one-league__mentors-intro {
+      height: auto !important;
+      min-height: 340px !important;
+      padding: 5rem 2rem 3rem !important;
+      box-sizing: border-box !important;
+      display: flex !important;
+      align-items: flex-end !important;
+      background-image: url(/academy/assets/images/gallery-theory.jpg) !important;
+      background-size: cover !important;
+      background-position: center !important;
+      position: relative !important;
+    }
+    .one-league__mentors-intro::before {
+      content: "" !important;
+      position: absolute !important;
+      top: 0 !important;
+      left: 0 !important;
+      right: 0 !important;
+      bottom: 0 !important;
+      background: linear-gradient(180deg, rgba(0,0,0,0.65) 0%, rgba(0,0,0,0.92) 100%) !important;
+      z-index: 1 !important;
+    }
+    .one-league__mentors-info {
+      position: relative !important;
+      z-index: 2 !important;
+      margin: 0 auto !important;
+      max-width: 1400px !important;
+      width: 100% !important;
+      padding: 0 !important;
+    }
+    .one-league__mentors-header {
+      font-family: Futura, sans-serif !important;
+      font-size: clamp(2rem, 3.5vw, 3rem) !important;
+      letter-spacing: 1px !important;
+      line-height: 1.2 !important;
+      margin: 0 0 1rem 0 !important;
+      width: 100% !important;
+      text-align: left !important;
+      color: #fff !important;
+    }
+    .one-league__mentors-header span {
+      display: inline !important;
+      color: #38bdf8 !important;
+    }
+    .one-league__mentors-text {
+      font-family: Futura, sans-serif !important;
+      font-size: clamp(0.95rem, 1.2vw, 1.15rem) !important;
+      line-height: 1.6 !important;
+      width: 100% !important;
+      max-width: 720px !important;
+      margin: 0 !important;
+      text-align: left !important;
+      color: #cbd5e0 !important;
+    }
+    .one-league__mentors-container {
+      max-width: 1440px !important;
+      margin: 0 auto !important;
+      padding: 3rem 1.5rem !important;
+      width: 100% !important;
+      box-sizing: border-box !important;
+    }
+    .one-league__mentors-box {
+      width: 100% !important;
+    }
+    .one-league__mentors-title {
+      color: #fff !important;
+      margin: 0 0 2rem 0 !important;
+      font-size: clamp(1.2rem, 2vw, 1.6rem) !important;
+      letter-spacing: 1.5px !important;
+      font-weight: 700 !important;
+    }
+    .one-league__mentors-grid {
+      display: grid !important;
+      grid-template-columns: repeat(4, 1fr) !important;
+      gap: 1.75rem !important;
+      width: 100% !important;
+      margin: 0 0 3rem 0 !important;
+      box-sizing: border-box !important;
+    }
+    @media screen and (max-width: 1100px) {
+      .one-league__mentors-grid {
+        grid-template-columns: repeat(2, 1fr) !important;
+        gap: 1.5rem !important;
+      }
+    }
+    @media screen and (max-width: 680px) {
+      .one-league__mentors-grid {
+        grid-template-columns: 1fr !important;
+        gap: 2rem !important;
+      }
+      .one-league__mentors-container {
+        padding: 2rem 1rem !important;
+      }
+    }
+    .one-league__mentors-card {
+      width: 100% !important;
+      max-width: 100% !important;
+      margin: 0 !important;
+      background: #141414 !important;
+      border: 1px solid rgba(255, 255, 255, 0.12) !important;
+      border-radius: 8px !important;
+      overflow: hidden !important;
+      display: flex !important;
+      flex-direction: column !important;
+      box-sizing: border-box !important;
+      transition: transform 0.25s ease, border-color 0.25s ease !important;
+    }
+    .one-league__mentors-card:hover {
+      transform: translateY(-4px) !important;
+      border-color: rgba(255, 255, 255, 0.25) !important;
+    }
+    .one-league__mentors-card--box {
+      position: relative !important;
+      width: 100% !important;
+      margin: 0 !important;
+      overflow: hidden !important;
+    }
+    .one-league__mentors-card--profile {
+      width: 100% !important;
+      height: auto !important;
+      aspect-ratio: 4 / 5 !important; /* same frame for every instructor photo */
+      object-fit: cover !important;
+      object-position: top center !important;
+      display: block !important;
+      margin: 0 !important;
+      border-radius: 0 !important;
+    }
+    .one-league__mentors-card--badge {
+      position: absolute !important;
+      top: 14px !important;
+      left: 14px !important;
+      right: auto !important;
+      bottom: auto !important;
+      transform: none !important;
+      transform-origin: unset !important;
+      background: rgba(0, 0, 0, 0.85) !important;
+      border: 1px solid #38bdf8 !important;
+      padding: 5px 12px !important;
+      border-radius: 4px !important;
+      display: inline-flex !important;
+      align-items: center !important;
+      gap: 6px !important;
+      z-index: 3 !important;
+      line-height: 1.2 !important;
+    }
+    .one-league__mentors-card--badge-text {
+      display: inline-block !important;
+      width: auto !important;
+      margin: 0 !important;
+      padding: 0 !important;
+      line-height: 1.2 !important;
+    }
+    .one-league__mentors-card--badge-text.cohort {
+      color: #38bdf8 !important;
+      font-size: 0.72rem !important;
+      font-weight: 700 !important;
+      letter-spacing: 1px !important;
+      text-transform: uppercase !important;
+    }
+    .one-league__mentors-card--badge-text.chair {
+      color: #fff !important;
+      font-size: 0.7rem !important;
+      opacity: 0.85 !important;
+      text-transform: uppercase !important;
+    }
+    .one-league__mentors-card-content {
+      padding: 1.5rem !important;
+      display: flex !important;
+      flex-direction: column !important;
+      flex-grow: 1 !important;
+      background: #141414 !important;
+    }
+    .one-league__mentors-card--name {
+      position: static !important;
+      width: auto !important;
+      background: transparent !important;
+      padding: 0 !important;
+      margin: 0 0 0.4rem 0 !important;
+      font-family: Futura, sans-serif !important;
+      font-size: 1.2rem !important;
+      font-weight: 700 !important;
+      color: #fff !important;
+      line-height: 1.3 !important;
+      text-align: left !important;
+      letter-spacing: 0.5px !important;
+    }
+    .one-league__mentors-card--role {
+      color: #cbd5e1 !important;
+      font-family: Futura, sans-serif !important;
+      font-size: 0.9rem !important;
+      font-weight: 600 !important;
+      letter-spacing: 0.5px !important;
+      margin: 0 0 0.85rem 0 !important;
+      line-height: 1.4 !important;
+      text-align: left !important;
+    }
+    .one-league__mentors-card--text {
+      font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, sans-serif !important;
+      font-size: 0.88rem !important;
+      line-height: 1.65 !important;
+      color: #cbd5e0 !important;
+      text-align: left !important;
+      margin: 0 !important;
+    }
+    .one-league__mentors-cta {
+      width: 100% !important;
+      max-width: 800px !important;
+      margin: 3rem auto 0 auto !important;
+      text-align: center !important;
+      display: flex !important;
+      flex-direction: column !important;
+      align-items: center !important;
+      border-top: 1px solid rgba(255, 255, 255, 0.1) !important;
+      padding-top: 2.5rem !important;
+      grid-column: 1 / -1 !important;
+    }
+    .one-league__mentors-cta--text {
+      font-family: Futura, sans-serif !important;
+      font-size: clamp(1.15rem, 2vw, 1.5rem) !important;
+      line-height: 1.4 !important;
+      margin: 0 0 1.5rem 0 !important;
+      color: #fff !important;
+      text-align: center !important;
+    }
+    /* Mobile Header Navigation Overflow Fix */
+    @media screen and (max-width: 992px) {
+      .one-league__header-nav-container {
+        display: none !important;
+      }
+      .one-league__header-container-toolbar {
+        padding: 0 1rem !important;
+      }
+    }
+    .button__transparent-white {
+      display: inline-block;
+      border: 1px solid #fff;
+      color: #fff;
+      padding: 12px 28px;
+      text-decoration: none;
+      font-size: 0.9rem;
+      letter-spacing: 2px;
+      transition: all 0.3s;
+      margin-top: 1rem;
+    }
+    .button__transparent-white:hover {
+      background: #fff;
+      color: #000;
+    }
+    /* Students section grid */
+    .one-league__students-container {
+      max-width: 1560px;
+      margin: 0 auto;
+      padding: 0 4rem;
+    }
+    #student-disciplines .one-league__students-container {
+      display: grid;
+      grid-template-columns: repeat(6, 1fr);
+      gap: 2rem 1.5rem;
+      margin-top: 2.5rem;
+      padding: 0;
+    }
+    @media (max-width: 1024px) {
+      #student-disciplines .one-league__students-container {
+        grid-template-columns: repeat(4, 1fr);
+      }
+    }
+    @media (max-width: 640px) {
+      #student-disciplines .one-league__students-container {
+        grid-template-columns: repeat(3, 1fr);
+      }
+    }
+    .one-league__students-category {
+      display: flex;
+      flex-direction: column;
+      align-items: center;
+      text-align: center;
+    }
+    .one-league__students-icon {
+      width: 60px;
+      height: 60px;
+      object-fit: contain;
+      margin-bottom: 0.75rem;
+      filter: drop-shadow(0 4px 6px rgba(0,0,0,0.5));
+    }
+    .one-league__students-category--text {
+      font-size: 0.85rem;
+      line-height: 1.3;
+      color: #e2e8f0;
+    }
+    .one-league__students-text.active {
+      color: #38bdf8;
+      font-weight: 700;
+      text-decoration: underline;
+    }
+    /* Faculty cards */
+    .one-league__faculty-member {
+      display: flex;
+      flex-direction: row;
+      gap: 3rem;
+      margin: 4rem 0;
+      align-items: center;
+    }
+    .one-league__faculty-member.reverse {
+      flex-direction: row-reverse;
+    }
+    .one-league__faculty-member--image {
+      width: 280px;
+      height: 280px;
+      object-fit: cover;
+      border-radius: 4px;
+      flex-shrink: 0;
+    }
+    .one-league__faculty-member--info {
+      flex: 1;
+    }
+    .one-league__faculty-member--header {
+      font-size: 2rem;
+      margin-bottom: 0.5rem;
+      letter-spacing: 1px;
+    }
+    .one-league__faculty-member--line {
+      width: 60px;
+      height: 3px;
+      background: #38bdf8;
+      margin-bottom: 1.5rem;
+    }
+    .one-league__faculty-member--text {
+      font-size: 1.1rem;
+      line-height: 1.7;
+      color: #cbd5e0;
+    }
+    /* Phones: stack photo over copy at full width, heading above its divider */
+    @media (max-width: 768px) {
+      .one-league__faculty-member,
+      .one-league__faculty-member.reverse {
+        flex-direction: column;
+        align-items: stretch;
+        gap: 1.5rem;
+        margin: 2.5rem 0;
+      }
+      .one-league__faculty-member--image {
+        width: 100%;
+        height: auto;
+        aspect-ratio: 4 / 3;
+        object-position: center 60%;
+        margin: 0;
+      }
+      .one-league__faculty-member--info {
+        width: 100%;
+      }
+      .one-league__faculty-member--box,
+      .one-league__faculty-member.reverse .one-league__faculty-member--box {
+        flex-direction: column;
+        align-items: flex-start;
+        margin: 0 0 1rem;
+      }
+      .one-league__faculty-member--header,
+      .one-league__faculty-member.reverse .one-league__faculty-member--header {
+        font-size: clamp(1.3rem, 6vw, 1.7rem);
+        line-height: 1.15;
+        letter-spacing: 0.5px;
+        margin: 0 0 0.75rem;
+      }
+      .one-league__faculty-member--line {
+        flex: none;
+        width: 48px;
+        height: 3px;
+        border: 0;
+        margin: 0;
+      }
+      .one-league__faculty-member--text {
+        font-size: 1rem;
+        line-height: 1.65;
+      }
+      .one-league__faculty-header {
+        font-size: clamp(1.9rem, 9vw, 2.4rem);
+        line-height: 1.1;
+        margin: 0 0 1rem;
+      }
+    }
+    /* Press carousel multi-slide layout */
+    .press-container .carousel-wrapper {
+      display: grid;
+      grid-template-columns: repeat(3, 1fr);
+      gap: 2rem;
+      margin-top: 2rem;
+    }
+    @media (max-width: 900px) {
+      .press-container .carousel-wrapper {
+        grid-template-columns: 1fr;
+      }
+    }
+    /* Header action & button styling */
+    .one-league__header-action-button {
+      background: transparent;
+      border: 1px solid #fff;
+      color: #fff;
+      padding: 6px 18px;
+      letter-spacing: 1px;
+      cursor: pointer;
+    }
+    .one-league__header-action-button:hover {
+      background: #fff;
+      color: #000;
+    }
+    /* Footer Styling - Clean, Responsive & Multi-Column */
+    .one-league__footer {
+      background: #050505 !important;
+      border-top: 1px solid rgba(255, 255, 255, 0.1) !important;
+      display: grid !important;
+      grid-template-columns: 1.6fr 1fr 1.3fr 1.1fr !important;
+      gap: 3rem !important;
+      padding: 5rem 6% 4rem !important;
+      color: #fff !important;
+      box-sizing: border-box !important;
+      width: 100% !important;
+      max-width: 1600px !important;
+      margin: 0 auto !important;
+    }
+    .one-league__footer .order-1 { order: 1 !important; }
+    .one-league__footer .order-2 { order: 2 !important; }
+    .one-league__footer .order-3 { order: 3 !important; }
+
+    .one-league__footer-disclaimer {
+      width: 100% !important;
+      margin: 0 !important;
+      font-size: 0.92rem !important;
+      line-height: 1.65 !important;
+      color: #a0aec0 !important;
+      text-align: left !important;
+    }
+    .one-league__footer-disclaimer p {
+      margin: 0 0 1rem 0 !important;
+    }
+    .one-league__footer-nav {
+      display: contents !important;
+    }
+    .one-league__footer-column {
+      width: 100% !important;
+      margin: 0 !important;
+      padding: 0 !important;
+    }
+    .one-league__footer-title {
+      font-family: Futura, sans-serif !important;
+      font-size: 1rem !important;
+      letter-spacing: 1.5px !important;
+      text-transform: uppercase !important;
+      color: #fff !important;
+      margin-bottom: 1.25rem !important;
+      font-weight: 700 !important;
+      display: block !important;
+    }
+    .one-league__footer-list {
+      list-style: none !important;
+      padding: 0 !important;
+      margin: 0 !important;
+    }
+    .one-league__footer-link {
+      list-style: none !important;
+      margin: 0.65rem 0 !important;
+      font-size: 0.9rem !important;
+      color: #cbd5e0 !important;
+      line-height: 1.55 !important;
+      padding: 0 !important;
+    }
+    .one-league__footer-link a {
+      color: #cbd5e0 !important;
+      text-decoration: none !important;
+      transition: color 0.2s ease !important;
+    }
+    .one-league__footer-link a:hover {
+      color: #38bdf8 !important;
+    }
+    .one-league__footer-last-column {
+      width: 100% !important;
+      padding: 0 !important;
+      margin: 0 !important;
+    }
+    .one-league__footer-text {
+      font-size: 0.9rem !important;
+      color: #a0aec0 !important;
+      line-height: 1.6 !important;
+      margin-bottom: 1.25rem !important;
+    }
+    .one-league__footer-icons {
+      display: flex !important;
+      align-items: center !important;
+      gap: 1.25rem !important;
+      margin-bottom: 1.5rem !important;
+    }
+    .one-league__footer-icons a {
+      display: inline-flex !important;
+      align-items: center !important;
+      justify-content: center !important;
+      margin: 0 !important;
+    }
+    .one-league__footer-icon {
+      width: 22px !important;
+      height: 22px !important;
+      object-fit: contain !important;
+      opacity: 0.8 !important;
+      transition: opacity 0.2s ease, transform 0.2s ease !important;
+    }
+    .one-league__footer-icon:hover {
+      opacity: 1 !important;
+      transform: translateY(-2px) !important;
+    }
+    .one-league__footer-button {
+      display: block !important;
+      margin-top: 1rem !important;
+    }
+    .one-league__footer-button a:hover {
+      background: #38bdf8 !important;
+      color: #0b2a5b !important;
+    }
+
+    @media screen and (max-width: 1080px) {
+      .one-league__footer {
+        grid-template-columns: repeat(2, 1fr) !important;
+        gap: 3rem 2.5rem !important;
+        padding: 4rem 4% 3rem !important;
+      }
+      .one-league__footer-nav {
+        display: contents !important;
+      }
+    }
+    @media screen and (max-width: 680px) {
+      .one-league__footer {
+        display: flex !important;
+        flex-direction: column !important;
+        gap: 2.5rem !important;
+        padding: 3.5rem 1.5rem !important;
+      }
+      .one-league__footer .order-1 { order: 1 !important; }
+      .one-league__footer .order-2 { order: 2 !important; }
+      .one-league__footer .order-3 { order: 3 !important; }
+      .one-league__footer-nav {
+        display: flex !important;
+        flex-direction: column !important;
+        gap: 2.5rem !important;
+      }
+      .one-league__footer-column {
+        width: 100% !important;
+      }
+    }
+
+    /* ==========================================================
+       DEDICATED C2 SECTION (#software-c2)
+       ========================================================== */
+    .one-league__c2-section {
+      background: #09090b !important;
+      padding: 5.5rem 6% 5rem !important;
+      border-top: 1px solid rgba(255, 255, 255, 0.08) !important;
+      border-bottom: 1px solid rgba(255, 255, 255, 0.08) !important;
+      box-sizing: border-box !important;
+      width: 100% !important;
+      position: relative !important;
+    }
+    .one-league__c2-container {
+      max-width: 1320px !important;
+      margin: 0 auto !important;
+      width: 100% !important;
+      box-sizing: border-box !important;
+    }
+    .one-league__c2-header {
+      text-align: center !important;
+      margin-bottom: 3.5rem !important;
+    }
+    .one-league__c2-badge {
+      display: inline-block !important;
+      color: #38bdf8 !important;
+      font-size: 0.75rem !important;
+      font-weight: 700 !important;
+      letter-spacing: 2px !important;
+      text-transform: uppercase !important;
+      margin-bottom: 0.75rem !important;
+    }
+    .one-league__c2-title {
+      font-family: Futura, -apple-system, BlinkMacSystemFont, sans-serif !important;
+      font-size: clamp(1.8rem, 3.2vw, 2.6rem) !important;
+      font-weight: 700 !important;
+      color: #fff !important;
+      margin: 0 0 1rem 0 !important;
+      text-transform: uppercase !important;
+      letter-spacing: 1.2px !important;
+      line-height: 1.2 !important;
+    }
+    .one-league__c2-subtitle {
+      color: #94a3b8 !important;
+      font-size: 1.05rem !important;
+      max-width: 720px !important;
+      margin: 0 auto !important;
+      line-height: 1.65 !important;
+      font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, sans-serif !important;
+    }
+    .one-league__c2-grid {
+      display: grid !important;
+      grid-template-columns: repeat(3, 1fr) !important;
+      gap: 2rem !important;
+      align-items: stretch !important;
+    }
+    .one-league__c2-card {
+      background: #121215 !important;
+      border: 1px solid rgba(255, 255, 255, 0.08) !important;
+      border-radius: 8px !important;
+      padding: 2.5rem 2rem !important;
+      display: flex !important;
+      flex-direction: column !important;
+      justify-content: space-between !important;
+      transition: border-color 0.3s ease, transform 0.3s ease, box-shadow 0.3s ease !important;
+      box-sizing: border-box !important;
+    }
+    .one-league__c2-card:hover {
+      border-color: rgba(56, 189, 248, 0.5) !important;
+      transform: translateY(-4px) !important;
+      box-shadow: 0 12px 30px rgba(0, 0, 0, 0.5) !important;
+    }
+    .one-league__c2-card-icon {
+      width: 48px !important;
+      height: 48px !important;
+      border-radius: 6px !important;
+      background: rgba(56, 189, 248, 0.1) !important;
+      border: 1px solid rgba(56, 189, 248, 0.25) !important;
+      display: flex !important;
+      align-items: center !important;
+      justify-content: center !important;
+      margin-bottom: 1.5rem !important;
+    }
+    .one-league__c2-card-title {
+      font-family: Futura, sans-serif !important;
+      font-size: 1.2rem !important;
+      font-weight: 700 !important;
+      color: #fff !important;
+      margin: 0 0 1rem 0 !important;
+      line-height: 1.35 !important;
+      letter-spacing: 0.5px !important;
+    }
+    .one-league__c2-card-text {
+      color: #cbd5e1 !important;
+      font-size: 0.92rem !important;
+      line-height: 1.7 !important;
+      margin: 0 0 1.5rem 0 !important;
+      flex-grow: 1 !important;
+      font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, sans-serif !important;
+    }
+    .one-league__c2-card-tag {
+      display: inline-block !important;
+      font-size: 0.72rem !important;
+      font-weight: 700 !important;
+      color: #38bdf8 !important;
+      letter-spacing: 1px !important;
+      text-transform: uppercase !important;
+      border-top: 1px solid rgba(255, 255, 255, 0.08) !important;
+      padding-top: 1.25rem !important;
+    }
+    @media screen and (max-width: 1024px) {
+      .one-league__c2-grid {
+        grid-template-columns: repeat(2, 1fr) !important;
+      }
+    }
+    @media screen and (max-width: 680px) {
+      .one-league__c2-section {
+        padding: 4rem 1.5rem 3.5rem !important;
+      }
+      .one-league__c2-grid {
+        grid-template-columns: 1fr !important;
+        gap: 1.5rem !important;
+      }
+      .one-league__c2-card {
+        padding: 2rem 1.5rem !important;
+      }
+    }
+
+    /* ==========================================================
+       TESTIMONIALS SLIDESHOW SECTION (#testimonials)
+       ========================================================== */
+    .Container_press-container-component__5nvnH {
+      background-color: #000 !important;
+      color: #fff !important;
+      background-image: linear-gradient(rgba(0, 0, 0, 0.90), rgba(0, 0, 0, 0.90)), url(/academy/assets/images/about-workshop.jpg) !important;
+      background-size: cover !important;
+      background-position: center !important;
+      padding: 5.5rem 0 6rem !important;
+      position: relative !important;
+      overflow: hidden !important;
+    }
+    .Container_press-container-component__5nvnH .press-container {
+      max-width: 1200px !important;
+      margin: 0 auto !important;
+      padding: 0 1.5rem !important;
+      box-sizing: border-box !important;
+    }
+    .one-league__testimonials-header {
+      text-align: center !important;
+      margin-bottom: 2.5rem !important;
+    }
+    .one-league__testimonials-badge {
+      display: inline-block !important;
+      color: #38bdf8 !important;
+      font-size: 0.75rem !important;
+      font-weight: 700 !important;
+      letter-spacing: 2px !important;
+      text-transform: uppercase !important;
+      margin-bottom: 0.75rem !important;
+    }
+    .Container_press-container-component__5nvnH .press-container .title {
+      font-family: Futura, -apple-system, BlinkMacSystemFont, sans-serif !important;
+      font-size: clamp(2rem, 3.5vw, 2.8rem) !important;
+      font-weight: 700 !important;
+      color: #fff !important;
+      margin: 0 0 1rem 0 !important;
+      padding: 0 !important;
+      text-transform: uppercase !important;
+      letter-spacing: 1.2px !important;
+      line-height: 1.2 !important;
+    }
+    .one-league__testimonials-sub {
+      color: #94a3b8 !important;
+      font-size: 1.05rem !important;
+      max-width: 680px !important;
+      margin: 0 auto !important;
+      line-height: 1.6 !important;
+      font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, sans-serif !important;
+    }
+    .Container_press-container-component__5nvnH .carousel-slider {
+      position: relative !important;
+      width: 100% !important;
+      margin: 0 auto !important;
+      padding: 1.5rem 0 3.5rem !important;
+    }
+    .Container_press-container-component__5nvnH .slider-wrapper {
+      overflow: hidden !important;
+      width: 100% !important;
+      position: relative !important;
+    }
+    .Container_press-container-component__5nvnH .slider {
+      display: flex !important;
+      transition: transform 0.5s cubic-bezier(0.25, 1, 0.5, 1) !important;
+      margin: 0 !important;
+      padding: 0 !important;
+      list-style: none !important;
+      width: 100% !important;
+    }
+    .Container_press-container-component__5nvnH .slider .slide {
+      min-width: 100% !important;
+      max-width: 100% !important;
+      flex-shrink: 0 !important;
+      display: flex !important;
+      justify-content: center !important;
+      align-items: stretch !important;
+      box-sizing: border-box !important;
+      padding: 0.5rem 1rem !important;
+      text-align: left !important;
+    }
+    .one-league__testimonials-slide-content {
+      width: 100% !important;
+      max-width: 860px !important;
+      display: flex !important;
+      justify-content: center !important;
+      margin: 0 auto !important;
+    }
+    .Container_press-container-component__5nvnH .Item_item-component__VGmL_ {
+      width: 100% !important;
+      background-image: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 24 24' fill='%2338bdf8' opacity='0.25'%3E%3Cpath d='M14.017 21v-7.391c0-5.704 3.731-9.57 8.983-10.609l.995 2.151c-2.432.917-3.995 3.638-3.995 5.849h4v10h-9.983zm-14.017 0v-7.391c0-5.704 3.748-9.57 9-10.609l.996 2.151c-2.433.917-3.996 3.638-3.996 5.849h3.983v10h-9.983z'/%3E%3C/svg%3E") !important;
+      background-repeat: no-repeat !important;
+      background-position: 28px 24px !important;
+      background-size: 42px !important;
+    }
+    .Container_press-container-component__5nvnH .Item_item-component__VGmL_ .card {
+      width: 100% !important;
+      max-width: 100% !important;
+      height: auto !important;
+      min-height: 250px !important;
+      border: 1px solid rgba(56, 189, 248, 0.4) !important;
+      background: rgba(14, 14, 14, 0.88) !important;
+      backdrop-filter: blur(12px) !important;
+      border-radius: 8px !important;
+      padding: 3.5rem 2.75rem 2.25rem 3.5rem !important;
+      box-sizing: border-box !important;
+      display: flex !important;
+      flex-direction: column !important;
+      justify-content: space-between !important;
+      box-shadow: 0 12px 35px rgba(0, 0, 0, 0.6) !important;
+      text-align: left !important;
+      transition: border-color 0.3s ease, box-shadow 0.3s ease !important;
+    }
+    .Container_press-container-component__5nvnH .Item_item-component__VGmL_ .card:hover {
+      border-color: rgba(56, 189, 248, 0.7) !important;
+      box-shadow: 0 16px 40px rgba(0, 0, 0, 0.8) !important;
+    }
+    .Container_press-container-component__5nvnH .Item_item-component__VGmL_ .card main .quote {
+      font-family: Futura, -apple-system, BlinkMacSystemFont, "Segoe UI", sans-serif !important;
+      font-size: clamp(1.05rem, 1.8vw, 1.25rem) !important;
+      line-height: 1.75 !important;
+      color: #f1f5f9 !important;
+      font-style: normal !important;
+      text-align: left !important;
+      margin-bottom: 2rem !important;
+      padding: 0 !important;
+    }
+    .Container_press-container-component__5nvnH .Item_item-component__VGmL_ .card footer {
+      text-align: left !important;
+      border-top: 1px solid rgba(255, 255, 255, 0.08) !important;
+      padding-top: 1.25rem !important;
+      display: flex !important;
+      flex-direction: column !important;
+      gap: 0.5rem !important;
+    }
+    .Container_press-container-component__5nvnH .Item_item-component__VGmL_ .card footer .name {
+      font-size: 1.1rem !important;
+      color: #38bdf8 !important;
+      font-weight: 700 !important;
+      letter-spacing: 0.5px !important;
+      line-height: 1.4 !important;
+      padding: 0 !important;
+    }
+    .Container_press-container-component__5nvnH .Item_item-component__VGmL_ .card footer .name strong {
+      color: #38bdf8 !important;
+      font-family: Futura, sans-serif !important;
+    }
+    .Container_press-container-component__5nvnH .Item_item-component__VGmL_ .card footer .name span {
+      color: #94a3b8 !important;
+      font-weight: 400 !important;
+      font-size: 0.95rem !important;
+      font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, sans-serif !important;
+    }
+    .one-league__testimonials-rating {
+      display: flex !important;
+      align-items: center !important;
+      gap: 10px !important;
+    }
+    .one-league__testimonials-rating .stars {
+      color: #38bdf8 !important;
+      font-size: 1rem !important;
+      letter-spacing: 2px !important;
+    }
+    .one-league__testimonials-rating .rating-label {
+      color: #64748b !important;
+      font-size: 0.8rem !important;
+      text-transform: uppercase !important;
+      letter-spacing: 0.5px !important;
+      font-weight: 600 !important;
+    }
+
+    /* Arrow Controls */
+    .one-league__testimonials-arrow {
+      position: absolute !important;
+      top: 50% !important;
+      transform: translateY(-50%) !important;
+      width: 44px !important;
+      height: 44px !important;
+      border-radius: 50% !important;
+      background: rgba(18, 18, 20, 0.85) !important;
+      border: 1px solid rgba(56, 189, 248, 0.4) !important;
+      color: #38bdf8 !important;
+      display: flex !important;
+      align-items: center !important;
+      justify-content: center !important;
+      cursor: pointer !important;
+      z-index: 10 !important;
+      transition: all 0.25s ease !important;
+      outline: none !important;
+      padding: 0 !important;
+    }
+    .one-league__testimonials-arrow:hover {
+      background: #38bdf8 !important;
+      color: #0b2a5b !important;
+      border-color: #38bdf8 !important;
+      transform: translateY(-50%) scale(1.08) !important;
+    }
+    .one-league__testimonials-arrow.prev {
+      left: -20px !important;
+    }
+    .one-league__testimonials-arrow.next {
+      right: -20px !important;
+    }
+
+    /* Dots */
+    .Container_press-container-component__5nvnH .control-dots {
+      position: relative !important;
+      bottom: auto !important;
+      margin-top: 1.5rem !important;
+      padding: 0 !important;
+      text-align: center !important;
+      width: 100% !important;
+      z-index: 2 !important;
+    }
+    .Container_press-container-component__5nvnH .control-dots .dot {
+      background: rgba(255, 255, 255, 0.3) !important;
+      border: 1px solid rgba(56, 189, 248, 0.4) !important;
+      width: 10px !important;
+      height: 10px !important;
+      border-radius: 50% !important;
+      display: inline-block !important;
+      margin: 0 6px !important;
+      cursor: pointer !important;
+      transition: all 0.3s ease !important;
+      opacity: 0.6 !important;
+    }
+    .Container_press-container-component__5nvnH .control-dots .dot.selected,
+    .Container_press-container-component__5nvnH .control-dots .dot:hover {
+      background: #38bdf8 !important;
+      border-color: #38bdf8 !important;
+      opacity: 1 !important;
+      transform: scale(1.3) !important;
+    }
+    .Container_press-container-component__5nvnH .carousel-status {
+      text-align: center !important;
+      font-size: 0.8rem !important;
+      color: #94a3b8 !important;
+      letter-spacing: 1px !important;
+      margin-top: 0.75rem !important;
+      position: static !important;
+      padding: 0 !important;
+      text-shadow: none !important;
+    }
+
+    @media screen and (max-width: 992px) {
+      .one-league__testimonials-arrow.prev {
+        left: 0 !important;
+      }
+      .one-league__testimonials-arrow.next {
+        right: 0 !important;
+      }
+    }
+    @media screen and (max-width: 680px) {
+      .Container_press-container-component__5nvnH {
+        padding: 4rem 0 5rem !important;
+      }
+      .Container_press-container-component__5nvnH .Item_item-component__VGmL_ {
+        background-position: 16px 16px !important;
+        background-size: 32px !important;
+      }
+      .Container_press-container-component__5nvnH .Item_item-component__VGmL_ .card {
+        padding: 3rem 1.25rem 1.75rem 1.5rem !important;
+      }
+      .Container_press-container-component__5nvnH .slider .slide {
+        padding: 0.5rem 0.25rem !important;
+      }
+      .one-league__testimonials-arrow {
+        display: none !important;
+      }
+    }
+
+    /* ==========================================================
+       STATS SECTION HORIZONTAL ALIGNMENT & RESPONSIVE POLISH
+       ========================================================== */
+    .one-league__stats {
+      background: #000 !important;
+      position: relative !important;
+      width: 100% !important;
+      overflow: hidden !important;
+      box-sizing: border-box !important;
+    }
+    .one-league__stats-container {
+      max-width: 1400px !important;
+      margin: 0 auto !important;
+      width: 100% !important;
+      box-sizing: border-box !important;
+    }
+
+    /* Metric 1 & 2: Promotion & Salary */
+    .one-league__stats-section--promotion,
+    .one-league__stats-section--salary {
+      display: flex !important;
+      flex-direction: row !important;
+      align-items: center !important;
+      justify-content: flex-start !important;
+      padding: 4rem 6% !important;
+      box-sizing: border-box !important;
+      width: 100% !important;
+    }
+    .one-league__stats-section--promotion {
+      background: #18181b !important;
+    }
+    .one-league__stats-section--salary {
+      background-color: #000 !important;
+      background-image: linear-gradient(rgba(0,0,0,0.85), rgba(0,0,0,0.85)), url(/academy/assets/oneleague/White-Dotted-Map.png) !important;
+      background-size: cover !important;
+      background-position: center !important;
+    }
+    .one-league__stats-number {
+      font-family: Futura, -apple-system, sans-serif !important;
+      font-size: clamp(3.5rem, 8vw, 8.5rem) !important;
+      font-weight: 700 !important;
+      line-height: 1 !important;
+      margin-right: 2.5rem !important;
+      flex-shrink: 0 !important;
+      color: #fff !important;
+    }
+    .one-league__stats-text-content {
+      font-family: Futura, -apple-system, BlinkMacSystemFont, sans-serif !important;
+      font-size: clamp(1rem, 2vw, 1.45rem) !important;
+      line-height: 1.5 !important;
+      color: #f1f5f9 !important;
+      letter-spacing: 1px !important;
+      width: auto !important;
+      flex-grow: 1 !important;
+    }
+    .one-league__stats-text-content strong {
+      color: #38bdf8 !important;
+      font-weight: 700 !important;
+    }
+
+    /* Metric 3: Pie Charts Section (3 Columns Horizontally Aligned) */
+    .one-league__stats-section--charts {
+      background: #000 !important;
+      padding: 5rem 5% 5.5rem !important;
+      display: grid !important;
+      grid-template-columns: repeat(3, 1fr) !important;
+      gap: 2.5rem !important;
+      align-items: flex-start !important;
+      justify-content: center !important;
+      box-sizing: border-box !important;
+      width: 100% !important;
+    }
+    .one-league__stats-pie-chart {
+      display: flex !important;
+      flex-direction: column !important;
+      align-items: center !important;
+      justify-content: flex-start !important;
+      text-align: center !important;
+      margin: 0 !important;
+      padding: 0 !important;
+      width: 100% !important;
+      max-width: 100% !important;
+      box-sizing: border-box !important;
+    }
+    .one-league__stats-pie {
+      position: relative !important;
+      width: 175px !important;
+      height: 175px !important;
+      margin: 0 auto 1.5rem auto !important;
+      display: flex !important;
+      align-items: center !important;
+      justify-content: center !important;
+      flex-shrink: 0 !important;
+    }
+    .one-league__stats-pie-svg {
+      width: 100% !important;
+      height: 100% !important;
+      display: block !important;
+    }
+    .one-league__stats-pie-bg {
+      fill: #000 !important;
+    }
+    .one-league__stats-pie-animated {
+      stroke: #4a4a4a !important;
+      transition: stroke-dashoffset 1.5s ease-out !important;
+    }
+    .one-league__stats-pie-percentage {
+      position: absolute !important;
+      top: 50% !important;
+      left: 50% !important;
+      transform: translate(-50%, -50%) !important;
+      font-family: Futura, -apple-system, sans-serif !important;
+      font-size: 2.8rem !important;
+      font-weight: 700 !important;
+      color: #fff !important;
+      text-shadow: 0 2px 10px rgba(0, 0, 0, 0.9) !important;
+      margin: 0 !important;
+      padding: 0 !important;
+      z-index: 2 !important;
+      line-height: 1 !important;
+      text-align: center !important;
+    }
+    .one-league__stats-pie-label {
+      position: static !important;
+      font-family: Futura, -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, sans-serif !important;
+      font-size: 1.05rem !important;
+      font-weight: 600 !important;
+      color: #cbd5e1 !important;
+      line-height: 1.45 !important;
+      letter-spacing: 0.5px !important;
+      text-align: center !important;
+      margin: 0 auto !important;
+      max-width: 280px !important;
+      z-index: 2 !important;
+    }
+
+    /* Mobile Responsive Alignment for Charts */
+    @media screen and (max-width: 768px) {
+      .one-league__stats-section--promotion,
+      .one-league__stats-section--salary {
+        padding: 2.25rem 1.25rem !important;
+        gap: 1.25rem !important;
+      }
+      .one-league__stats-number {
+        font-size: clamp(2.5rem, 11vw, 4rem) !important;
+        margin-right: 0 !important;
+      }
+      .one-league__stats-text-content {
+        font-size: 0.92rem !important;
+        line-height: 1.4 !important;
+      }
+      .one-league__stats-section--charts {
+        display: grid !important;
+        grid-template-columns: repeat(3, 1fr) !important;
+        gap: 0.75rem !important;
+        padding: 3rem 0.75rem 3.5rem !important;
+      }
+      .one-league__stats-pie {
+        width: 86px !important;
+        height: 86px !important;
+        margin: 0 auto 0.75rem auto !important;
+      }
+      .one-league__stats-pie-percentage {
+        font-size: 1.45rem !important;
+      }
+      .one-league__stats-pie-label {
+        font-size: 0.74rem !important;
+        line-height: 1.35 !important;
+        letter-spacing: 0.2px !important;
+        max-width: 100% !important;
+      }
+    }
+
+    @media screen and (max-width: 380px) {
+      .one-league__stats-section--charts {
+        gap: 0.4rem !important;
+        padding: 2.5rem 0.4rem 3rem !important;
+      }
+      .one-league__stats-pie {
+        width: 76px !important;
+        height: 76px !important;
+      }
+      .one-league__stats-pie-percentage {
+        font-size: 1.25rem !important;
+      }
+      .one-league__stats-pie-label {
+        font-size: 0.68rem !important;
+        line-height: 1.25 !important;
+      }
+    }
+  </style>
+ 
+<style id="nati-hero-overrides">
+@media screen and (max-width:767px){.one-league__about-flex{flex-direction:column!important;align-items:stretch!important;gap:1.5rem!important}.one-league__about-founder{width:100%!important;max-width:100%!important;display:block!important;height:auto!important}.one-league__about-founder .one-league__about-image{display:block!important;width:100%!important;height:auto!important;aspect-ratio:3/2;margin:0!important}}
+@media screen and (max-width:767px){.one-league__faculty-member--text,.one-league__scholarship-intro,.one-league__about-text{text-align:left!important}}
+@media screen and (max-width:767px){
+.one-league__impact-text{padding-left:20px!important;padding-right:20px!important;box-sizing:border-box!important;width:100%!important}
+.one-league__impact-intro,.one-league__impact-alumnus{width:100%!important;max-width:100%!important}
+.one-league__stats-section{flex-direction:column!important;align-items:stretch!important;gap:1.5rem!important}
+.one-league__stats-section>*{width:100%!important;max-width:100%!important;flex:none!important}
+.one-league__stats-text-content{width:100%!important}
+}
+/* Apply Now / admissions: stack photo above text on tablets and phones */
+@media screen and (max-width:967px){
+.one-league__scholarship-content{flex-direction:column-reverse!important;align-items:stretch!important;gap:2rem!important}
+.one-league__scholarship-text,.one-league__scholarship-image{width:100%!important;max-width:100%!important;flex:none!important;padding-left:0!important;padding-right:0!important;box-sizing:border-box!important}
+.one-league__scholarship{padding-left:0!important;padding-right:0!important}
+.one-league__scholarship-image img{width:100%!important;height:auto!important;max-height:70vh!important;object-fit:cover!important}
+.one-league__scholarship-title{font-size:clamp(1.8rem,8vw,2.6rem)!important;line-height:1.15!important}
+.one-league__scholarship-container{padding-left:20px!important;padding-right:20px!important;box-sizing:border-box!important}
+}
+@media screen and (max-width:767px){
+.one-league__welcome-text{width:auto!important;max-width:100%!important;padding:1.5rem 20px 0!important;font-size:1.15rem!important;line-height:1.5!important;box-sizing:border-box!important}
+.one-league__welcome{padding-bottom:2.5rem!important}
+.mba-flow-item{flex-direction:column!important;align-items:stretch!important;gap:.6rem!important}
+.mba-flow-item .mba-flow-label{width:auto!important;margin-bottom:.25rem!important;writing-mode:horizontal-tb!important;transform:none!important;height:auto!important}
+.Item_curriculum-component__lPjrC .title{line-height:1.2!important}
+.mba-flow-item .mba-flow-name{width:100%!important;height:auto!important;writing-mode:horizontal-tb!important;border-left:2px solid rgba(255,255,255,.25)!important;border-right:0!important;border-top:0!important;border-bottom:0!important;padding:.35rem 0 .35rem .8rem!important;text-align:left!important;font-size:1rem!important;line-height:1.35!important}
+.mba-flow-item .mba-flow-name small{display:block!important;width:auto!important;font-size:.85rem!important;opacity:.8}
+.mba-flow-item .mba-flow-name br{display:none}
+.mba-flow-item .mba-flow-separator{display:none!important}
+}
+@media screen and (max-width:767px){
+.one-league__welcome-animation{height:auto!important;min-height:5.2rem!important;margin-bottom:1rem!important}
+.one-league__welcome-title{width:100%!important;font-size:clamp(1.6rem,7.5vw,2.2rem)!important;line-height:1.15!important}
+.one-league__splash .eif-content-container{padding-left:20px!important;padding-right:20px!important;box-sizing:border-box!important;width:100%!important}
+}
+@media screen and (max-width:420px){.one-league__programs-info{width:100%!important;max-width:100%!important;box-sizing:border-box!important;padding-left:0!important;padding-right:0!important}}
+/* Phone polish: stacked photo captions and minimum readable label size */
+@media screen and (max-width:767px){
+.one-league__about-founder .one-league__about-title{position:static!important;height:auto!important;text-align:left!important;margin:.5rem 0 0!important;transform:none!important;width:100%!important;max-width:100%!important}
+.mba-flow-label,.mba-deadline{font-size:12px!important}
+.one-league__stats-pie-label{font-size:12px!important;line-height:1.3!important}
+}
+#student-disciplines .nati-apps-dots{display:flex;justify-content:center;gap:10px;margin-top:22px}
+#student-disciplines .nati-apps-dots button{width:9px;height:9px;padding:0;border:0;border-radius:50%;background:rgba(255,255,255,.35);cursor:pointer;transition:background .3s,transform .3s}
+#student-disciplines .nati-apps-dots button.active{background:#fff;transform:scale(1.25)}
+/* Course curriculum sections: plain background, no photos */
+.Item_curriculum-component__lPjrC{background-image:none!important;background-color:#000!important}
+/* Operational Applications: 3-up sliding carousel (2-up tablet, 1-up phone) */
+#student-disciplines .one-league__students-container.nati-apps-carousel{display:block!important;overflow:hidden!important;width:100%!important;max-width:1200px!important;padding:0!important}
+#student-disciplines .nati-apps-track{display:flex!important;gap:20px;will-change:transform}
+#student-disciplines .nati-apps-track .one-league__students-category{flex:0 0 calc((100% - 40px)/3)!important;width:auto!important;max-width:none!important;box-sizing:border-box!important}
+@media screen and (max-width:967px){#student-disciplines .nati-apps-track .one-league__students-category{flex-basis:calc((100% - 20px)/2)!important}}
+@media screen and (max-width:560px){#student-disciplines .nati-apps-track .one-league__students-category{flex-basis:100%!important}}
+/* Testimonials: photo and quote in two separate cards, side by side (stacked on phones) */
+#testimonials-slider-root .card.nati-testim-card{display:grid!important;grid-template-columns:300px minmax(0,1fr)!important;gap:28px!important;align-items:stretch!important;background:transparent!important;box-shadow:none!important;max-width:980px!important;margin:0 auto!important;padding:0!important}
+#testimonials-slider-root .card.nati-testim-card .nati-testim-portrait{width:100%!important;height:auto!important;min-height:380px!important;margin:0!important;flex:none!important;border-radius:18px!important;border:0!important;background-size:cover!important;background-position:center top!important;box-shadow:0 24px 50px -24px rgba(11,42,91,.45)!important}
+#testimonials-slider-root .card.nati-testim-card .nati-testim-body{margin:0!important;padding:44px 48px!important;border-radius:18px!important;min-height:0!important;border:1px solid rgba(11,42,91,.18)!important;box-shadow:0 24px 50px -24px rgba(11,42,91,.35)!important}
+@media screen and (max-width:767px){
+#testimonials-slider-root .card.nati-testim-card{grid-template-columns:1fr!important;gap:16px!important}
+#testimonials-slider-root .card.nati-testim-card .nati-testim-portrait{min-height:260px!important}
+#testimonials-slider-root .card.nati-testim-card .nati-testim-body{padding:28px 22px!important}
+}
+/* Training Fleet & Equipment: tidy two-column desktop layout */
+@media screen and (min-width:968px){
+#fleet .one-league__students-row{text-align:left!important;margin-bottom:4rem!important}
+#fleet .one-league__students-title{text-align:left!important;font-size:1.35rem!important;margin:0 0 1.5rem!important;position:static!important}
+#student-countries .one-league__students-container{display:grid!important;grid-template-columns:minmax(0,1.1fr) minmax(0,1fr)!important;align-items:center!important;gap:3rem!important}
+#student-map{position:static!important;width:100%!important;max-width:560px!important;height:auto!important;left:auto!important;top:auto!important;transform:none!important}
+#student-countries .one-league__students-textbox{position:static!important;width:auto!important;text-align:left!important}
+#student-countries .one-league__students-textbox p{text-align:left!important;font-size:1.1rem!important;margin:0!important}
+}
+/* Operational Applications cards: larger photos on desktop (3 per row) */
+@media screen and (min-width:968px){
+#student-disciplines .one-league__students-container{display:grid!important;grid-template-columns:repeat(3,minmax(0,1fr))!important;gap:20px!important;width:100%!important;max-width:1200px!important}
+#student-disciplines .one-league__students-category{width:auto!important;max-width:none!important;margin:0!important;padding:.75rem!important;display:flex!important;flex-direction:column!important}
+#student-disciplines .one-league__students-category img{height:240px!important;margin-bottom:1rem!important}
+#student-disciplines .one-league__students-category--text{font-size:1.05rem!important}
+}
+#student-disciplines .one-league__students-category img{object-fit:cover!important}
+@media screen and (max-width:967px){#student-disciplines .one-league__students-category img{height:150px!important}}
+@media screen and (max-width:420px){#student-disciplines .one-league__students-category img{height:200px!important}}
+/* Training Fleet & Equipment: stack cleanly on tablets/phones */
+@media screen and (max-width:967px){
+#fleet .one-league__students-container{display:flex!important;flex-direction:column!important;align-items:stretch!important;width:100%!important;max-width:100%!important;padding-left:0!important;padding-right:0!important;gap:1rem!important}
+#fleet>.one-league__students-container{padding:3rem 20px!important;box-sizing:border-box!important}
+#fleet .one-league__students-header{font-size:clamp(2.2rem,11vw,3.5rem)!important;line-height:1.05!important;margin-bottom:2rem!important;padding:0!important}
+#fleet .one-league__students-row{display:block!important;width:100%!important;margin:0 0 2.5rem!important;padding:0!important}
+#fleet .one-league__students-title{position:static!important;text-align:left!important;margin:0 0 1rem!important;font-size:.95rem!important}
+#fleet .one-league__students-map{display:block!important;width:100%!important;max-width:420px!important;height:auto!important;margin:0 auto!important;position:static!important}
+#fleet .one-league__students-textbox{width:100%!important;max-width:100%!important;position:static!important;text-align:left!important;display:block!important;column-count:auto!important;columns:auto!important}
+#fleet .one-league__students-textbox p{text-align:left!important;font-size:1rem!important;margin:0!important;max-width:100%!important}
+#fleet .one-league__students-text{display:inline!important;width:auto!important;text-align:left!important;font-size:.9rem!important;line-height:1.6!important}
+#fleet .one-league__students-display{position:static!important;font-size:clamp(1.6rem,9vw,2.6rem)!important;line-height:1.1!important;letter-spacing:.08em!important;text-align:left!important;margin:1rem 0 0!important;width:100%!important;word-break:normal!important;overflow-wrap:anywhere!important}
+#student-disciplines .one-league__students-container{display:grid!important;grid-template-columns:repeat(2,minmax(0,1fr))!important;gap:12px!important}
+#student-disciplines .one-league__students-category{width:auto!important;height:auto!important;min-height:0!important;margin:0!important;padding:.75rem!important;transform:none!important;position:static!important;display:flex!important;flex-direction:column!important}
+#student-disciplines .one-league__students-category img{display:block!important}
+#student-disciplines .one-league__students-category--text{position:static!important;transform:none!important;width:auto!important;font-size:.85rem!important;line-height:1.3!important;text-align:left!important;margin:0!important;overflow-wrap:anywhere!important}
+}
+@media screen and (max-width:420px){#student-disciplines .one-league__students-container{grid-template-columns:1fr!important}}
+/* Global guard against horizontal overflow on small screens */
+@media screen and (max-width:967px){html,body{overflow-x:hidden!important}img{max-width:100%}.mba-content{display:block!important}.mba-description,.mba-curriculum,.mba-curriculum-flow{width:100%!important;max-width:100%!important;min-width:0!important;box-sizing:border-box!important}.mba-flow-item,.mba-flow-name{min-width:0!important;white-space:normal!important;overflow-wrap:anywhere!important}}
+/* Keep curriculum "Learn More" buttons visible on phones (they were black on the black background) */
+/* Any button with inline white text must still turn dark on its white hover fill */
+.Button_button-container__PBTxX:hover .button:not(.secondary),.Button_button-container__PBTxX .button:not(.secondary):hover{color:#000!important}
+/* Hero photos: full-viewport slide, photo covers the whole screen */
+div.one-league__splash,.one-league__splash .slider .slide>section.one-league__splash{height:100vh!important;min-height:100vh!important;height:100svh!important;min-height:100svh!important}
+.one-league__splash .slider .slide [class$="-image"],.one-league__splash .slider .slide [class*="-image "]{background-size:cover!important;background-repeat:no-repeat!important;background-position:center!important}
+.one-league__splash .slider .slide>section.one-league__splash{position:relative;overflow:hidden}
+  .starter-image{background-image:url(/academy/assets/images/hero-about-us.jpg)!important;background-position:50%!important}
+  .eif-image.nati-hero1-image{background-image:linear-gradient(rgba(0,0,0,.45),rgba(0,0,0,.45)),url(/academy/assets/images/NATI-7-2.jpg)!important;background-position:50%!important;background-size:cover!important}
+  .eif-image{background-image:linear-gradient(rgba(0,0,0,.5),rgba(0,0,0,.5)),url(/academy/assets/images/nati-ops-live-7216.jpg)!important;background-position:50%!important}
+  .ai-venture-lab-image{background-image:linear-gradient(rgba(0,0,0,.5),rgba(0,0,0,.5)),url(/academy/assets/images/nati-ops-live-395.jpg)!important;background-position:50%!important}
+  .promo-image{background-image:linear-gradient(rgba(0,0,0,.35),rgba(0,0,0,.55)),url(/academy/assets/images/nati-drone-in-flight.jpg)!important;background-position:50%!important;background-size:cover!important}
+  .mba-image{background-image:linear-gradient(rgba(0,0,0,.5),rgba(0,0,0,.5)),url(/academy/assets/images/nati-ground-school-field.jpg)!important;background-position:50%!important}
+  .dsf-image{background-image:linear-gradient(rgba(0,0,0,.5),rgba(0,0,0,.5)),url(/academy/assets/images/skygrid-gcs-mission.webp)!important;background-position:50%!important}
+  .one-league__header-logo{height:52px!important}
+  .one-league__impact--desktop{background-image:linear-gradient(90deg,rgba(0,0,0,.85) 0%,rgba(0,0,0,.6) 55%,rgba(0,0,0,.25) 100%),url(/academy/assets/images/admissions-officers.jpg)!important;background-position:center right!important}
+  .one-league__impact-story-section-mobile{background-image:linear-gradient(rgba(0,0,0,.7),rgba(0,0,0,.7)),url(/academy/assets/images/admissions-officers.jpg)!important}
+  .one-league__bg-image--1{background-image:linear-gradient(rgba(0,0,0,.45),rgba(0,0,0,.45)),url(/academy/assets/images/NTI-3.jpg)!important}
+  .one-league__bg-image--2{background-image:linear-gradient(rgba(0,0,0,.45),rgba(0,0,0,.45)),url(/academy/assets/images/NTI-37.jpg)!important}
+  .one-league__bg-image--3{background-image:linear-gradient(rgba(0,0,0,.45),rgba(0,0,0,.45)),url(/academy/assets/images/NTI-8.jpg)!important}
+  .one-league__bg-image--4{background-image:linear-gradient(rgba(0,0,0,.45),rgba(0,0,0,.45)),url(/academy/assets/images/NTI-21.jpg)!important}
+
+  /* Testimonial cards: pill image + light quote card */
+  .Item_item-component__VGmL_ .card.nati-testim-card{display:flex!important;flex-direction:row!important;align-items:center!important;background:transparent!important;border:0!important;box-shadow:none!important;padding:0!important;max-width:860px;margin:0 auto;text-align:left}
+  .nati-testim-portrait{flex:0 0 230px;width:230px;height:420px;border-radius:999px;background-size:cover;background-position:center;position:relative;z-index:2;box-shadow:0 20px 50px -20px rgba(0,0,0,.7)}
+  /* Testimonials palette: white + navy only */
+  html body .Container_press-container-component__5nvnH{background:#fff!important;background-image:none!important}
+  html body .one-league__testimonials-badge{color:#0b2a5b!important;opacity:.85}
+  html body .Container_press-container-component__5nvnH .press-container .title{color:#0b2a5b!important}
+  html body .one-league__testimonials-sub{color:#0b2a5b!important;opacity:.8}
+  html body .Container_press-container-component__5nvnH .Item_item-component__VGmL_{background-image:none!important}
+  html body .one-league__testimonials-arrow{background:#0b2a5b!important;border:1px solid #0b2a5b!important;color:#fff!important}
+  html body .one-league__testimonials-arrow:hover{background:#fff!important;color:#0b2a5b!important;border-color:#0b2a5b!important}
+  html body .Container_press-container-component__5nvnH .control-dots .dot{background:transparent!important;border:1px solid #0b2a5b!important;opacity:.6!important}
+  html body .Container_press-container-component__5nvnH .control-dots .dot.selected,
+  html body .Container_press-container-component__5nvnH .control-dots .dot:hover{background:#0b2a5b!important;border-color:#0b2a5b!important;opacity:1!important}
+  html body .Container_press-container-component__5nvnH .carousel-status{color:#0b2a5b!important}
+  #testimonials-slider-root .nati-testim-portrait{border:4px solid #fff}
+  #testimonials-slider-root .nati-testim-body{flex:1 1 auto;background:#fff;color:#0b2a5b;border-radius:18px;margin-left:-60px;padding:48px 48px 44px 100px;min-height:360px;display:flex;flex-direction:column;justify-content:center}
+  .nati-testim-mark{font-family:Georgia,'Times New Roman',serif;font-size:96px;line-height:.6;color:#0b2a5b;display:block;margin-bottom:18px;font-weight:700}
+  #testimonials-slider-root .nati-testim-body .quote{color:#0b2a5b!important;font-family:Georgia,'Times New Roman',serif!important;font-size:19px!important;line-height:1.55!important;font-weight:400!important}
+  #testimonials-slider-root .nati-testim-body footer{border-top:0!important;padding-top:22px!important;margin-top:0!important}
+  #testimonials-slider-root .nati-testim-body .name{display:flex;flex-direction:column;gap:2px}
+  #testimonials-slider-root .nati-testim-body .name strong{color:#0b2a5b!important;font-family:Georgia,'Times New Roman',serif;text-transform:uppercase;letter-spacing:.02em;font-size:16px}
+  #testimonials-slider-root .nati-testim-body .name span{color:#0b2a5b!important;font-style:italic;font-size:13px}
+  #testimonials-slider-root .nati-testim-body .one-league__testimonials-rating .stars{color:#0b2a5b!important}
+  #testimonials-slider-root .nati-testim-body .one-league__testimonials-rating .rating-label{color:#0b2a5b!important}
+  @media (max-width:760px){
+    .Item_item-component__VGmL_ .card.nati-testim-card{flex-direction:column!important}
+    .nati-testim-portrait{flex:0 0 200px;height:200px;width:200px;margin:0 auto -60px;border-radius:999px}
+    #testimonials-slider-root .nati-testim-body{margin-left:0;padding:80px 24px 28px;min-height:0}
+    .nati-testim-mark{font-size:72px}
+    #testimonials-slider-root .nati-testim-body .quote{font-size:16px!important}
+  }
+</style>
+<link rel="stylesheet" href="/academy/css/light.css" />
+   <link rel="stylesheet" href="/assets/fonts/reference/fonts.css" />
+  </head>
+ <body class="one-league">
+  <div id="__next">
+   <main class="one-league">
+    <header class="MuiPaper-root MuiAppBar-root MuiAppBar-positionFixed MuiAppBar-colorPrimary one-league__header-app-bar one-league__header-app-bar--black one-league__header-app-bar--fixed one-league__header-app-bar--top one-league__header-app-bar--black-bg mui-fixed MuiPaper-elevation0">
+     <div class="MuiToolbar-root MuiToolbar-regular one-league__header-container one-league__header-container-toolbar MuiToolbar-gutters">
+      <a class="one-league__header-brand-link" href="/academy/index.html" style="display:inline-flex;align-items:center;text-decoration:none;gap:12px;">
+       <img alt="NATI Logo" class="one-league__header-logo" src="/academy/assets/images/logo-white.png" style="height:36px;max-width:180px;width:auto;object-fit:contain;"/>
+      </a>
+      <button class="nati-menu-toggle" type="button" aria-expanded="false" aria-controls="academy-navigation">Menu</button>
+      <nav id="academy-navigation" aria-label="Main navigation" class="one-league__header-nav-container">
+       <div class="jss6">
+        <button class="MuiButtonBase-root MuiButton-root MuiButton-text one-league__header-nav-button" data-scroll-to="#about" tabindex="0" type="button">
+         <span class="MuiButton-label">
+          DISCOVER NATI
+         </span>
+        </button>
+        <button class="MuiButtonBase-root MuiButton-root MuiButton-text one-league__header-nav-button" data-scroll-to="#ground-school" tabindex="0" type="button">
+         <span class="MuiButton-label">
+          GROUND SCHOOL
+         </span>
+        </button>
+        <button class="MuiButtonBase-root MuiButton-root MuiButton-text one-league__header-nav-button" data-scroll-to="#course-architecture" tabindex="0" type="button">
+         <span class="MuiButton-label">
+          COURSE ARCHITECTURE
+         </span>
+        </button>
+        <button class="MuiButtonBase-root MuiButton-root MuiButton-text one-league__header-nav-button" data-scroll-to="#testimonials" tabindex="0" type="button">
+         <span class="MuiButton-label">
+          TESTIMONIALS
+         </span>
+        </button>
+        <button class="MuiButtonBase-root MuiButton-root MuiButton-text one-league__header-nav-button" data-scroll-to="#instructors" tabindex="0" type="button">
+         <span class="MuiButton-label">
+          INSTRUCTORS
+         </span>
+        </button>
+       </div>
+      </nav>
+      <div class="jss6">
+       <ul class="MuiList-root one-league__header-links-list MuiList-padding">
+        <li class="MuiListItem-root one-league__header-links-list-item MuiListItem-gutters">
+         <button class="MuiButtonBase-root MuiButton-root MuiButton-outlined one-league__header-action-button one-league__header-action-button--white MuiButton-colorInherit" data-scroll-to="#admissions" tabindex="0" type="button" width="50%">
+          <span class="MuiButton-label">
+           APPLY NOW
+          </span>
+         </button>
+        </li>
+       </ul>
+      </div>
+     </div>
+    </header>
+    <div class="one-league__splash">
+     <div class="carousel-root">
+      <div class="carousel carousel-slider" style="width:100%">
+       <ul class="control-dots">
+        <li aria-label="slide item 1" class="dot selected" role="button" tabindex="0" value="0">
+        </li>
+        <li aria-label="slide item 2" class="dot" role="button" tabindex="0" value="1">
+        </li>
+        <li aria-label="slide item 3" class="dot" role="button" tabindex="0" value="2">
+        </li>
+        <li aria-label="slide item 4" class="dot" role="button" tabindex="0" value="3">
+        </li>
+        <li aria-label="slide item 5" class="dot" role="button" tabindex="0" value="4">
+        </li>
+        <li aria-label="slide item 6" class="dot" role="button" tabindex="0" value="5">
+        </li>
+        <li aria-label="slide item 7" class="dot" role="button" tabindex="0" value="6">
+        </li>
+       </ul>
+       <button aria-label="previous slide / item" class="control-arrow control-prev" type="button">
+       </button>
+       <div class="slider-wrapper axis-horizontal">
+        <ul class="slider animated" style="-webkit-transform:translate3d(0,0,0);-ms-transform:translate3d(0,0,0);-o-transform:translate3d(0,0,0);transform:translate3d(0,0,0);-webkit-transition-duration:350ms;-moz-transition-duration:350ms;-o-transition-duration:350ms;transition-duration:350ms;-ms-transition-duration:350ms">
+         <li class="slide selected">
+          <section class="one-league__splash">
+           <span class="eif-image nati-hero1-image">
+           </span>
+           <div class="eif-content-container">
+            <p class="eif-title">
+             Nethawk Aviation Training Institute
+            </p>
+            <p class="eif-subtitle">
+             Where Excellence Takes Flight
+            </p>
+            <a class="Button_button-container__PBTxX" href="#admissions" style="width:fit-content;z-index:1">
+             <div class="button transparent small bordered">
+              Apply Now
+             </div>
+            </a>
+           </div>
+          </section>
+         </li>
+        <li class="slide">
+          <section class="one-league__splash">
+           <span class="eif-image">
+           </span>
+           <div class="eif-content-container">
+            <p class="eif-title">
+             Aviation Ground School &amp; UAS Specialization
+            </p>
+            <p class="eif-subtitle">
+             Pioneering Defence &amp; Enterprise Aerospace
+            </p>
+            <a class="Button_button-container__PBTxX" href="#course-architecture" style="width:fit-content;z-index:1">
+             <div class="button transparent small bordered">
+              Learn More
+             </div>
+            </a>
+           </div>
+          </section>
+         </li>
+         <li class="slide selected previous">
+          <section class="one-league__splash">
+           <span class="starter-image">
+           </span>
+           <span class="one-league__bg-image one-league__bg-image--1">
+           </span>
+           <span class="one-league__bg-image one-league__bg-image--2">
+           </span>
+           <span class="one-league__bg-image one-league__bg-image--3">
+           </span>
+           <span class="one-league__bg-image one-league__bg-image--4">
+           </span>
+           <div class="one-league__about2">
+            <img alt="NATI Logo" class="one-league__logo mobile" src="/academy/assets/images/logo-white.png"/>
+            <div class="one-league__content">
+             <img alt="NATI Logo" class="one-league__logo center desktop" src="/academy/assets/images/logo-white.png"/>
+             <div class="one-league__info">
+              <div class="one-league__form">
+               <h1 class="tu">
+                Nethawk Aviation Training Institute
+               </h1>
+               <h1 class="one-league__intro">
+                is a premier aviation training institution bridging the gap between traditional manned aviation and advanced Unmanned Aircraft Systems (UAS) training in Nigeria and across Africa.
+               </h1>
+              </div>
+              <div style="padding-top:18px">
+              </div>
+              <h1 class="one-league__intro">
+               <b>
+                2026 Cohort Applications Now Open.
+               </b>
+               <br/>
+               Intake: Basic UAS, Advanced Operations, C2 &amp; Ground School
+              </h1>
+              <div class="align">
+               <a class="Button_button-container__PBTxX" href="#admissions" style="width:fit-content;z-index:1">
+                <div class="button transparent small bordered">
+                 APPLY NOW
+                </div>
+               </a>
+              </div>
+             </div>
+            </div>
+           </div>
+          </section>
+         </li>
+         <li class="slide">
+          <section class="one-league__splash">
+           <span class="ai-venture-lab-image">
+           </span>
+           <div class="ai-venture-lab-content-container">
+            <p class="ai-venture-lab-title">
+             Tactical &amp; Enterprise UAS Operations
+            </p>
+            <p class="ai-venture-lab-subtitle tu">
+             8 Weeks Basic • 4 Weeks Advanced • 3 Weeks Mission Qualification
+            </p>
+            <a class="Button_button-container__PBTxX" href="#course-architecture" style="width:fit-content;z-index:1">
+             <div class="button transparent small bordered">
+              Learn More
+             </div>
+            </a>
+           </div>
+          </section>
+         </li>
+         <li class="slide">
+          <section class="one-league__splash">
+           <span class="promo-image">
+           </span>
+           <div class="promo-content-container">
+            <div class="promo-content">
+             <div class="promo-title tu">
+              WHERE EXCELLENCE
+              <br/>
+              TAKES FLIGHT
+             </div>
+             <div class="promo-subtitle tu">
+              BRIDGING MANNED AVIATION &amp; ADVANCED UAS TRAINING
+             </div>
+            </div>
+            <div class="promo-logos-container">
+             <div class="promo-logo-description tu">
+              PREMIER AVIATION TRAINING INSTITUTION • NIGERIA • 2026 BROCHURE
+             </div>
+            </div>
+           </div>
+          </section>
+         </li>
+         <li class="slide">
+          <section class="one-league__splash">
+           <span class="mba-image">
+           </span>
+           <div class="mba-content-container">
+            <p class="mba-title">
+             Where Aviation Begins: Aviation Ground School
+            </p>
+            <p class="mba-subtitle">
+             Core Curriculum
+            </p>
+            <a class="Button_button-container__PBTxX" href="#course-architecture" style="width:fit-content;z-index:1">
+             <div class="button transparent small bordered">
+              Learn More
+             </div>
+            </a>
+           </div>
+          </section>
+         </li>
+         <li class="slide">
+          <section class="one-league__splash">
+           <span class="dsf-image">
+           </span>
+           <div class="dsf-content-container">
+            <p class="dsf-title">
+             Software &amp; Command Integration
+            </p>
+            <p class="dsf-subtitle">
+             Flight is only half the mission: SKYGRID mission planning, C2 / GCS operations &amp; geospatial imagery analysis
+            </p>
+            <a class="Button_button-container__PBTxX" href="#course-architecture" style="width:fit-content;z-index:1">
+             <div class="button transparent small bordered">
+              Learn More
+             </div>
+            </a>
+           </div>
+          </section>
+         </li>
+        </ul>
+       </div>
+       <button aria-label="next slide / item" class="control-arrow control-next" type="button">
+       </button>
+       <p class="carousel-status">
+        1 of 7
+       </p>
+      </div>
+     </div>
+    </div>
+    <div class="one-league__fastcompany">
+     <a href="#about">
+      <section class="fast_company-container">
+       <div class="fast_company-container box-border">
+        <h3 class="fast_company-header1 tu">
+         NETHAWK AVIATION TRAINING INSTITUTE (NATI)
+        </h3>
+        <h3 class="fast_company-header2 tu">
+         Centre of Excellence for African Aerospace, Defence, and Enterprise UAS Training
+        </h3>
+        <div class="center">
+         <span class="Button_button-container__PBTxX" style="display:inline-block;width:fit-content;z-index:1">
+          <div class="button transparent underline small">
+           DISCOVER NATI &gt;
+          </div>
+         </span>
+        </div>
+       </div>
+      </section>
+     </a>
+     <style>
+      .one-league__fastcompany section.fast_company-container{background:linear-gradient(rgba(11,42,91,.35),rgba(11,42,91,.55)),url('/academy/assets/images/nati-facility-night.jpg') center/cover no-repeat !important}
+      .one-league__fastcompany .fast_company-container.box-border{background:none !important}
+      /* template adds an 80% black overlay here that buried the photo and greyed the text */
+      .one-league__fastcompany .fast_company-container.box-border::before{display:none !important}
+      .one-league__fastcompany .fast_company-header1,.one-league__fastcompany .fast_company-header2{text-shadow:0 2px 12px rgba(0,0,0,.6)}
+      .one-league__fastcompany .fast_company-header1,.one-league__fastcompany .fast_company-header2,.one-league__fastcompany .button{color:#fff !important;opacity:1 !important}
+      .one-league__fastcompany a:hover .button,.one-league__fastcompany .button:hover{color:#000 !important;background:#fff !important}
+     </style>
+    </div>
+    <section class="one-league__welcome">
+     <div class="one-league__welcome-container one-league__container-desktop">
+      <div class="one-league__welcome-animation">
+       <span class="one-league__welcome-title">
+        Where excellence takes flight
+       </span>
+       <span class="one-league__welcome-title">
+        Aviation Ground School
+       </span>
+       <span class="one-league__welcome-title">
+        Tactical &amp; Enterprise UAS
+       </span>
+       <span class="one-league__welcome-title">
+        Defence &amp; Civil Aviation
+       </span>
+       <span class="one-league__welcome-title">
+        Flight Simulation Labs
+       </span>
+       <span class="one-league__welcome-title">
+        Precision &amp; Safety
+       </span>
+       <span class="one-league__welcome-title">
+        SKYGRID Mission Planning
+       </span>
+       <span class="one-league__welcome-title">
+        Enterprise UAS Fleet
+       </span>
+       <span class="one-league__welcome-title">
+        Commercial Pilot Pathways
+       </span>
+       <span class="one-league__welcome-title">
+        Nethawk Aviation Institute
+       </span>
+       <span class="one-league__welcome-title">
+        Where excellence takes flight
+       </span>
+       <span class="one-league__welcome-title">
+        Aviation Ground School
+       </span>
+       <span class="one-league__welcome-title">
+        Tactical &amp; Enterprise UAS
+       </span>
+       <span class="one-league__welcome-title">
+        Defence &amp; Civil Aviation
+       </span>
+       <span class="one-league__welcome-title">
+        Flight Simulation Labs
+       </span>
+       <span class="one-league__welcome-title">
+        Precision &amp; Safety
+       </span>
+       <span class="one-league__welcome-title">
+        SKYGRID Mission Planning
+       </span>
+       <span class="one-league__welcome-title">
+        Enterprise UAS Fleet
+       </span>
+       <span class="one-league__welcome-title">
+        Commercial Pilot Pathways
+       </span>
+       <span class="one-league__welcome-title">
+        Nethawk Aviation Institute
+       </span>
+      </div>
+      <p class="one-league__welcome-text">
+       Aviation excellence is cultivated in an environment purpose-built for precision, innovation, and performance.
+      </p>
+     </div>
+    </section>
+    <div>
+     <section class="one-league__programs" id="about">
+      <div class="one-league__programs-banner">
+       <div class="one-league__programs-banner-content">
+        <h2 class="one-league__programs-header tu">
+         Academic Programmes &amp; Certifications
+        </h2>
+       </div>
+      </div>
+     </section>
+    </div>
+    <section class="mba-section" id="ground-school">
+     <div class="mba-container">
+      <h2 class="mba-title">
+       Where Aviation Begins:
+       <br/>
+       Aviation Ground School
+      </h2>
+      <div class="mba-content">
+       <div class="mba-description">
+        <p>
+         Exceptional aviators are built on a foundation of knowledge long before they take the controls. At Nethawk Aviation Training Institute (NATI), every trainee begins with a comprehensive Aviation Ground School Programme that instils the principles, discipline, and professionalism that define safe and competent aviation practice.
+        </p>
+        <br/>
+        <p>
+         Our philosophy extends far beyond teaching students how to handle unmanned aircraft. We develop aviation professionals with the technical competence, operational judgement, and safety mindset required to excel in both commercial and mission-critical environments.
+        </p>
+       </div>
+       <div class="mba-curriculum">
+        <div class="mba-curriculum-flow">
+         <div class="mba-flow-item">
+          <span class="mba-flow-label">
+           FOUNDATIONAL GROUND PILLARS
+          </span>
+          <span class="mba-flow-name mba-flow-name-border" style="font-size:0.95rem;">
+           Aerodynamics &amp; Flight Mechanics
+           <br/>
+           <small style="color:#a0aec0;">
+            Lift, Drag, Thrust &amp; Weight
+           </small>
+          </span>
+          <span class="mba-flow-separator">
+           •
+          </span>
+          <span class="mba-flow-name mba-flow-name-border" style="font-size:0.95rem;">
+           Aviation Meteorology
+           <br/>
+           <small style="color:#a0aec0;">
+            Micro-Weather &amp; Atmosphere
+           </small>
+          </span>
+          <span class="mba-flow-separator">
+           •
+          </span>
+          <span class="mba-flow-name mba-flow-name-border" style="font-size:0.95rem;">
+           Airspace Law &amp; Navigation
+           <br/>
+           <small style="color:#a0aec0;">
+            ATC, Charts &amp; Classifications
+           </small>
+          </span>
+         </div>
+         <div class="mba-flow-item" style="margin-top:1rem;">
+          <span class="mba-flow-label">
+           OPERATIONAL DISCIPLINES
+          </span>
+          <span class="mba-flow-name mba-flow-name-border" style="font-size:0.95rem;">
+           Human Performance &amp; CRM
+           <br/>
+           <small style="color:#a0aec0;">
+            Crew Resource &amp; Fatigue Mgmt
+           </small>
+          </span>
+          <span class="mba-flow-separator">
+           •
+          </span>
+          <span class="mba-flow-name mba-flow-name-border" style="font-size:0.95rem;">
+           Safety Management Systems (SMS)
+          </span>
+          <span class="mba-flow-separator">
+           •
+          </span>
+          <span class="mba-flow-name" style="font-size:0.95rem;">
+           Flight Planning &amp; Charts
+          </span>
+         </div>
+        </div>
+       </div>
+      </div>
+      <div class="mba-button-container">
+       <a class="Button_button-container__PBTxX" href="#admissions" style="width:fit-content;z-index:1">
+        <div class="button transparent normal bordered">
+         ENROLL IN GROUND SCHOOL
+        </div>
+       </a>
+      </div>
+      <div class="mba-deadline">
+       2026 Academic Year • Cohort Admissions Ongoing
+      </div>
+     </div>
+    </section>
+    <section class="Item_curriculum-component__lPjrC" id="course-architecture">
+     <div class="curriculum-container">
+      <div class="title-container">
+       <div class="title">
+        Basic UAS Course (8 Weeks)
+       </div>
+      </div>
+      <div class="text-container">
+       <div class="text">
+        This foundational programme introduces trainees to the essential principles of Unmanned Aircraft Systems (UAS), covering aerodynamics, airspace regulations, meteorology, flight safety, and fundamental flight operations. Through theoretical knowledge and practical training, students develop a strong understanding of UAS systems, operational procedures, and safe flight practices.
+       </div>
+       <details class="expanded-content nati-curriculum" open>
+        <summary>Explore curriculum</summary>
+        <div class="nati-curriculum-body">
+         <div>
+          <ul>
+           <li>
+            Aerodynamics &amp; Principles of UAS Flight
+           </li>
+           <li>
+            Airspace Regulations &amp; NCAA Guidelines
+           </li>
+           <li>
+            Aviation Meteorology &amp; Micro-Weather Patterns
+           </li>
+           <li>
+            Flight Safety &amp; Emergency Procedures
+           </li>
+           <li>
+            Fundamental Flight Operations &amp; Dual-Control Practice
+           </li>
+           <li>
+            Basic Maintenance, Battery &amp; System Inspection
+           </li>
+           <li>
+            Flight Simulator Practice Sessions
+           </li>
+           <li>
+            Pre-Flight Briefing &amp; Checklists
+           </li>
+          </ul>
+         </div>
+         <a class="Button_button-container__PBTxX" style="width:fit-content;z-index:1" href="#admissions">
+          <div class="button transparent mobile-black normal bordered">
+           Enquire about this course
+          </div>
+         </a>
+         <div class="carousel">
+         </div>
+        </div>
+       </details>
+      </div>
+     </div>
+    </section>
+    <section class="Item_curriculum-component__lPjrC">
+     <div class="curriculum-container dark-mode">
+      <div class="title-container light">
+       <div class="title">
+        Advanced UAS Course (4 Weeks)
+       </div>
+      </div>
+      <div class="text-container">
+       <div class="text">
+        Pushing beyond basic flight, the advanced course introduces complex flight profiles, night operations, beyond visual line of sight (BVLOS) foundations, and multi-rotor vs. fixed-wing transition mechanics.
+       </div>
+       <details class="expanded-content nati-curriculum" open>
+        <summary>Explore curriculum</summary>
+        <div class="nati-curriculum-body">
+         <div>
+          <ul>
+           <li>
+            Complex Flight Profiles &amp; Precision Maneuvers
+           </li>
+           <li>
+            Night Flight Operations &amp; Illuminated Visual Landing
+           </li>
+           <li>
+            Beyond Visual Line of Sight (BVLOS) Foundations
+           </li>
+           <li>
+            Multi-Rotor vs. Fixed-Wing Transition Mechanics
+           </li>
+           <li>
+            High-Density Airspace &amp; ATC Coordination
+           </li>
+           <li>
+            Advanced Fail-Safe, GPS Loss &amp; RTL Protocols
+           </li>
+          </ul>
+         </div>
+         <a class="Button_button-container__PBTxX" style="width:fit-content;z-index:1" href="#admissions">
+          <div class="button transparent normal bordered">
+           Enquire about this course
+          </div>
+         </a>
+         <div class="subtext">
+          Prerequisite: Basic UAS Course or Equivalent Flight Hours
+         </div>
+         <div class="carousel">
+         </div>
+        </div>
+       </details>
+      </div>
+     </div>
+     <div class="bppe-container dark-mode">
+      <div class="title-container desktop">
+      </div>
+     </div>
+    </section>
+    <section class="Item_curriculum-component__lPjrC">
+     <div class="curriculum-container">
+      <div class="title-container">
+       <div class="title">
+        Specific Mission Qualification &amp; Executive Ops (3 Wks)
+       </div>
+      </div>
+      <div class="text-container">
+       <div class="text">
+        Tactical and commercial specialization. Students learn to execute real-world deployments tailored to specific industry needs, paired with executive courses in mission planning and strategic operations management.
+       </div>
+       <details class="expanded-content nati-curriculum" open>
+        <summary>Explore curriculum</summary>
+        <div class="nati-curriculum-body">
+         <div>
+          <ul>
+           <li>
+            Intelligence, Surveillance, and Reconnaissance (ISR)
+           </li>
+           <li>
+            Critical Asset &amp; Infrastructure Protection
+           </li>
+           <li>
+            Mining &amp; Topographical Surveying Operations
+           </li>
+           <li>
+            Oil &amp; Gas Pipeline Inspection &amp; Thermal Diagnostics
+           </li>
+           <li>
+            UAS Mission Planner Course (2 Weeks) - Safe &amp; Efficient Flight Design
+           </li>
+           <li>
+            Strategic UAS Operations Management Course (2 Weeks) - Scale &amp; Regulate Drones
+           </li>
+           <li>
+            Geospatial Photogrammetry &amp; Orthomosaic Modeling
+           </li>
+           <li>
+            Mission Debriefing, Reporting &amp; Incident Investigation
+           </li>
+          </ul>
+         </div>
+         <a class="Button_button-container__PBTxX" style="width:fit-content;z-index:1" href="#admissions">
+          <div class="button transparent mobile-black normal bordered">
+           Enquire about this course
+          </div>
+         </a>
+         <div class="subtext">
+          Specialized Track: Defence, Law Enforcement, Enterprise &amp; Civil Applications
+         </div>
+         <div class="carousel">
+         </div>
+        </div>
+       </details>
+      </div>
+     </div>
+     <div class="bppe-container">
+      <div class="title-container desktop">
+      </div>
+     </div>
+    </section>
+    <!-- =======================================================
+         DEDICATED C2 SECTION (Page 10 of brochure)
+         ======================================================= -->
+    <section class="one-league__c2-section" id="software-c2">
+     <div class="one-league__c2-container">
+      <div class="one-league__c2-header">
+       <h2 class="one-league__c2-title">Software &amp; Command Integration (C2)</h2>
+       <p class="one-league__c2-subtitle">
+        Flight is only half the mission. NATI integrates training on enterprise mission planning, ground telemetry, and geospatial processing into every operational flight curriculum.
+       </p>
+      </div>
+      <div class="one-league__c2-grid">
+       <div class="one-league__c2-card">
+        <div>
+         <h3 class="one-league__c2-card-title">Advanced Mission Planning Software — SKYGRID</h3>
+         <p class="one-league__c2-card-text">
+          Comprehensive training on SKYGRID for dynamic airspace authorization, automated route planning, UTM deconfliction, and precision flight boundary management across commercial and tactical aerospace operations.
+         </p>
+        </div>
+        <span class="one-league__c2-card-tag">Airspace Authorization &amp; UTM</span>
+       </div>
+
+       <div class="one-league__c2-card">
+        <div>
+         <h3 class="one-league__c2-card-title">Command and Control (C2) Architectures — GCS</h3>
+         <p class="one-league__c2-card-text">
+          Hands-on mastery of Ground Control Stations (GCS) and Base Operations. Students operate enterprise telemetry links, real-time vehicle diagnostics, fail-safe override systems, and multi-node command networks.
+         </p>
+        </div>
+        <span class="one-league__c2-card-tag">Base Operations &amp; Telemetry</span>
+       </div>
+
+       <div class="one-league__c2-card">
+        <div>
+         <h3 class="one-league__c2-card-title">Geospatial Mapping &amp; Photogrammetry Analysis</h3>
+         <p class="one-league__c2-card-text">
+          Comprehensive payload and imagery analytics training using industry-standard photogrammetry pipelines. Processing high-resolution RGB, thermal, and multispectral datasets for surveying, mining, agriculture, and intelligence.
+         </p>
+        </div>
+        <span class="one-league__c2-card-tag">Payload &amp; Sensor Analytics</span>
+       </div>
+      </div>
+     </div>
+    </section>
+
+    <!-- =======================================================
+         TESTIMONIALS SLIDESHOW SECTION
+         ======================================================= -->
+    <section class="Container_press-container-component__5nvnH" id="testimonials">
+     <div class="press-container">
+      <div class="one-league__testimonials-header">
+       <h3 class="title">Testimonials &amp; Endorsements</h3>
+       <p class="one-league__testimonials-sub">
+        Hear from our flight trainees, corporate partners, and aerospace alumni who have translated NATI training into operational excellence.
+       </p>
+      </div>
+      <div class="carousel-container">
+       <div class="Carousel_carousel-component__lT9lp">
+        <div class="carousel-container is-centered">
+         <div class="carousel-root">
+          <div class="carousel carousel-slider" id="testimonials-slider-root" style="width:100%">
+           
+           <!-- Navigation Arrows -->
+           <button class="one-league__testimonials-arrow prev" id="testim-prev" type="button" aria-label="Previous Testimonial">
+            <svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round">
+             <polyline points="15 18 9 12 15 6"></polyline>
+            </svg>
+           </button>
+           <button class="one-league__testimonials-arrow next" id="testim-next" type="button" aria-label="Next Testimonial">
+            <svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round">
+             <polyline points="9 18 15 12 9 6"></polyline>
+            </svg>
+           </button>
+
+           <!-- Slider Viewport -->
+           <div class="slider-wrapper axis-horizontal">
+            <ul class="slider animated" id="testimonials-slider-track">
+             
+             <!-- Slide 1 -->
+             <li class="slide selected" data-slide-index="0">
+              <div class="one-league__testimonials-slide-content">
+               <section class="Item_item-component__VGmL_">
+                <div class="card nati-testim-card">
+                 <div class="nati-testim-portrait" style="background-image:url(/academy/assets/images/NTI-97.jpg)"></div>
+                 <div class="nati-testim-body">
+                 <span class="nati-testim-mark" aria-hidden="true">&ldquo;</span>
+                 <main>
+                  <div class="quote">
+                   NATI made flight discipline practical. Every single drill connected classroom aerodynamics directly to field decision-making. Transitioning into multi-rotor and fixed-wing tactical profiles gave me genuine operational confidence.
+                  </div>
+                 </main>
+                 <footer>
+                  <div class="name">
+                   <strong>Amina Bello</strong>
+                   <span>UAV Pilot Trainee &amp; Flight Operations Specialist</span>
+                  </div>
+                  <div class="one-league__testimonials-rating">
+                   <span class="stars">&#9733;&#9733;&#9733;&#9733;&#9733;</span>
+                   <span class="rating-label">5.0 &middot; Flight Operations</span>
+                  </div>
+                 </footer>
+                </div>
+                </div>
+               </section>
+              </div>
+             </li>
+
+             <!-- Slide 2 -->
+             <li class="slide" data-slide-index="1">
+              <div class="one-league__testimonials-slide-content">
+               <section class="Item_item-component__VGmL_">
+                <div class="card nati-testim-card">
+                 <div class="nati-testim-portrait" style="background-image:url(/academy/assets/images/prog-3.jpg)"></div>
+                 <div class="nati-testim-body">
+                 <span class="nati-testim-mark" aria-hidden="true">&ldquo;</span>
+                 <main>
+                  <div class="quote">
+                   The avionics workshop and drone assembly lab changed the way I diagnose UAV hardware issues. The curriculum is rigorous, serious, and deeply technical &mdash; it felt immediately career-ready for aerospace maintenance.
+                  </div>
+                 </main>
+                 <footer>
+                  <div class="name">
+                   <strong>David Okoro</strong>
+                   <span>Drone Engineering &amp; Assembly Alumni</span>
+                  </div>
+                  <div class="one-league__testimonials-rating">
+                   <span class="stars">&#9733;&#9733;&#9733;&#9733;&#9733;</span>
+                   <span class="rating-label">5.0 &middot; Drone Engineering Lab</span>
+                  </div>
+                 </footer>
+                </div>
+                </div>
+               </section>
+              </div>
+             </li>
+
+             <!-- Slide 3 -->
+             <li class="slide" data-slide-index="2">
+              <div class="one-league__testimonials-slide-content">
+               <section class="Item_item-component__VGmL_">
+                <div class="card nati-testim-card">
+                 <div class="nati-testim-portrait" style="background-image:url(/academy/assets/images/NTI-44.jpg)"></div>
+                 <div class="nati-testim-body">
+                 <span class="nati-testim-mark" aria-hidden="true">&ldquo;</span>
+                 <main>
+                  <div class="quote">
+                   The geospatial mapping program gave us genuine operating discipline, not just software clicks. Processing high-resolution photogrammetry point clouds and multispectral agricultural datasets set a new benchmark for our consultancy.
+                  </div>
+                 </main>
+                 <footer>
+                  <div class="name">
+                   <strong>Halima Yusuf</strong>
+                   <span>GIS, Mapping &amp; Aerial Survey Trainee</span>
+                  </div>
+                  <div class="one-league__testimonials-rating">
+                   <span class="stars">&#9733;&#9733;&#9733;&#9733;&#9733;</span>
+                   <span class="rating-label">4.9 &middot; GIS &amp; Photogrammetry</span>
+                  </div>
+                 </footer>
+                </div>
+                </div>
+               </section>
+              </div>
+             </li>
+
+             <!-- Slide 4 -->
+             <li class="slide" data-slide-index="3">
+              <div class="one-league__testimonials-slide-content">
+               <section class="Item_item-component__VGmL_">
+                <div class="card nati-testim-card">
+                 <div class="nati-testim-portrait" style="background-image:url(/academy/assets/images/NTI-33.jpg)"></div>
+                 <div class="nati-testim-body">
+                 <span class="nati-testim-mark" aria-hidden="true">&ldquo;</span>
+                 <main>
+                  <div class="quote">
+                   NATI&rsquo;s team brings procedural structure, standard operating safety terminology, and measurable outcomes to unmanned aerial capacity building. Their pilots operate with the rigor and logbook discipline of commercial aviators.
+                  </div>
+                 </main>
+                 <footer>
+                  <div class="name">
+                   <strong>NOVA Field Services</strong>
+                   <span>Enterprise Aviation Partner Organisation</span>
+                  </div>
+                  <div class="one-league__testimonials-rating">
+                   <span class="stars">&#9733;&#9733;&#9733;&#9733;&#9733;</span>
+                   <span class="rating-label">5.0 &middot; Enterprise Partner</span>
+                  </div>
+                 </footer>
+                </div>
+                </div>
+               </section>
+              </div>
+             </li>
+
+             <!-- Slide 5 -->
+             <li class="slide" data-slide-index="4">
+              <div class="one-league__testimonials-slide-content">
+               <section class="Item_item-component__VGmL_">
+                <div class="card nati-testim-card">
+                 <div class="nati-testim-portrait" style="background-image:url(/academy/assets/images/NTI-75.jpg)"></div>
+                 <div class="nati-testim-body">
+                 <span class="nati-testim-mark" aria-hidden="true">&ldquo;</span>
+                 <main>
+                  <div class="quote">
+                   NATI bridges the gap between traditional manned aviation standards and advanced unmanned aerial systems. Their training culture is procedural, calm, and uncompromisingly safety-first. Exactly what the African aerospace industry requires.
+                  </div>
+                 </main>
+                 <footer>
+                  <div class="name">
+                   <strong>Aviation Safety &amp; Compliance Advisory</strong>
+                   <span>Civil Aviation Compliance Desk</span>
+                  </div>
+                  <div class="one-league__testimonials-rating">
+                   <span class="stars">&#9733;&#9733;&#9733;&#9733;&#9733;</span>
+                   <span class="rating-label">5.0 &middot; Regulatory Safety Review</span>
+                  </div>
+                 </footer>
+                </div>
+                </div>
+               </section>
+              </div>
+             </li>
+
+            </ul>
+           </div>
+
+           <!-- Dot Indicators -->
+           <ul class="control-dots" id="testimonials-dots">
+            <li><button type="button" aria-label="Show testimonial 1" class="dot selected" data-index="0"></button></li>
+            <li><button type="button" aria-label="Show testimonial 2" class="dot" data-index="1"></button></li>
+            <li><button type="button" aria-label="Show testimonial 3" class="dot" data-index="2"></button></li>
+            <li><button type="button" aria-label="Show testimonial 4" class="dot" data-index="3"></button></li>
+            <li><button type="button" aria-label="Show testimonial 5" class="dot" data-index="4"></button></li>
+           </ul>
+
+           <p class="carousel-status" id="testimonials-status">
+            1 of 5
+           </p>
+          </div>
+         </div>
+        </div>
+       </div>
+      </div>
+     </div>
+    </section>
+    <section class="one-league__mentors" id="instructors">
+     <div class="one-league__mentors-intro">
+      <div class="one-league__mentors-info">
+       <h3 class="one-league__mentors-header tu">
+        Meet Our
+        <span>
+         Instructors
+        </span>
+       </h3>
+       <p class="one-league__mentors-text">
+        NATI's faculty comprises distinguished Nigerian Air Force general officers, pioneer aerospace engineers, seasoned aviators, and indigenous UAS innovators.
+       </p>
+      </div>
+     </div>
+     <div class="one-league__mentors-container">
+      <div class="one-league__mentors-box">
+       <p class="one-league__mentors-title tu">
+        DISTINGUISHED FACULTY &amp; INSTRUCTORS
+       </p>
+       <div class="one-league__mentors-grid">
+        <div class="one-league__mentors-card">
+         <div class="one-league__mentors-card--box">
+          <img alt="AVM Ayoola O. Jolasinmi (Rtd)" class="one-league__mentors-card--profile" src="/academy/assets/images/instructor-jolasinmi.jpg"/>
+         </div>
+         <div class="one-league__mentors-card-content">
+          <h4 class="one-league__mentors-card--name tu">
+           AVM Ayoola O. Jolasinmi (Rtd)
+          </h4>
+          <p class="one-league__mentors-card--role">
+           Air Vice Marshal (Rtd.)
+          </p>
+          <p class="one-league__mentors-card--text">
+           With decades of distinguished service in the Nigerian Air Force, Air Vice Marshal (Rtd.) Ayoola Jolasinmi is a highly accomplished aviation and defence leader who has held several of the military's most influential appointments, including Air Officer Commanding, Air Training Command, Chief of Defence Policy and Plans, and Chief of Defence Space Administration, providing leadership in pilot training, aviation operations, strategic planning, and emerging aerospace capabilities.
+          </p>
+         </div>
+        </div>
+        <div class="one-league__mentors-card">
+         <div class="one-league__mentors-card--box">
+          <img alt="AVM Paul O. Jemitola (Rtd)" class="one-league__mentors-card--profile" src="/academy/assets/images/instructor-jemitola.jpg"/>
+         </div>
+         <div class="one-league__mentors-card-content">
+          <h4 class="one-league__mentors-card--name tu">
+           AVM Paul O. Jemitola (Rtd)
+          </h4>
+          <p class="one-league__mentors-card--role">
+           Air Vice Marshal (Rtd.)
+          </p>
+          <p class="one-league__mentors-card--text">
+           A distinguished aerospace engineer, aviation educator, and defence leader with decades of service in the Nigerian Air Force. A former Commandant of the Air Force Institute of Technology (AFIT), lead designer of the Nigerian Air Force's indigenous Unmanned Aerial Vehicle (UAV), and Professor of Aerospace Engineering, his expertise in aircraft design, research, innovation, and aviation training makes him a leading authority in aerospace education and technological advancement.
+          </p>
+         </div>
+        </div>
+        <div class="one-league__mentors-card">
+         <div class="one-league__mentors-card--box">
+          <img alt="Flt. Lt. Adedoyin Akerele (Rtd)" class="one-league__mentors-card--profile" src="/academy/assets/images/instructor-akerele.jpg"/>
+         </div>
+         <div class="one-league__mentors-card-content">
+          <h4 class="one-league__mentors-card--name tu">
+           Flt. Lt. Adedoyin Akerele (Rtd)
+          </h4>
+          <p class="one-league__mentors-card--role">
+           Flight Lieutenant (Rtd.)
+          </p>
+          <p class="one-league__mentors-card--text">
+           An accomplished aviator, Unmanned Aircraft Systems (UAS) specialist, and aviation professional with expertise spanning manned and unmanned aircraft operations, aviation management, and security. Trained in Nigeria, the United States, Portugal, and the United Arab Emirates, his multidisciplinary experience in flight operations, UAS training, and aviation innovation reflects a commitment to advancing modern aviation through excellence, technology, and professional development.
+          </p>
+         </div>
+        </div>
+        <div class="one-league__mentors-card">
+         <div class="one-league__mentors-card--box">
+          <img alt="David Akinola Opateyibo" class="one-league__mentors-card--profile" src="/academy/assets/images/instructor-opateyibo.jpg"/>
+         </div>
+         <div class="one-league__mentors-card-content">
+          <h4 class="one-league__mentors-card--name tu">
+           David Akinola Opateyibo
+          </h4>
+          <p class="one-league__mentors-card--role">
+           Aircraft Builder &amp; UAS Pioneer
+          </p>
+          <p class="one-league__mentors-card--text">
+           An accomplished aviation innovator, aircraft builder, and Unmanned Aircraft Systems (UAS) specialist recognized for pioneering indigenous drone development in Nigeria. With expertise in aircraft construction, drone operations, aviation systems, and international remote pilot certification, his passion for innovation and aviation technology continues to inspire the next generation of aerospace professionals.
+          </p>
+         </div>
+        </div>
+       </div>
+       <div class="one-league__mentors-cta">
+        <h3 class="one-league__mentors-cta--text">
+         Interested in corporate, defence, or specialized agency training with our faculty?
+        </h3>
+        <div class="one-league__mentors-cta--button">
+         <a class="button__transparent button__transparent-white tu" href="/cdn-cgi/l/email-protection#ec8d8881859f9f8583829fac828998848d9b879f838099988583829fc2839e8b">
+          CONTACT ADMISSIONS
+         </a>
+        </div>
+       </div>
+      </div>
+     </div>
+    </section>
+    <section class="one-league__students" id="fleet">
+     <div class="one-league__students-container">
+      <h2 class="one-league__students-header">
+       Training Fleet
+       <br class="mobile-hidden"/>
+       &amp; Equipment
+      </h2>
+      <div class="one-league__students-row" id="student-countries">
+       <h4 class="one-league__students-title">
+        Fleet &amp; Technology Integration
+       </h4>
+       <div class="one-league__students-container">
+        <img alt="world-map" class="one-league__students-map desktop" id="student-map" src="/academy/assets/oneleague/World-Map-1L.png"/>
+        <div class="one-league__students-textbox">
+         <p style="font-size:1.15rem;line-height:1.7;color:#e2e8f0;max-width:900px;margin:1rem 0;">
+          NATI provides hands-on training on advanced enterprise UAS platforms, equipping trainees with the practical experience and technical confidence required to operate modern systems in professional environments.
+         </p>
+        </div>
+       </div>
+      </div>
+      <div class="one-league__students-row" id="student-disciplines">
+       <h4 class="one-league__students-title">
+        Operational Applications &amp; Mission Capabilities
+       </h4>
+       <div class="one-league__students-container">
+        <div class="one-league__students-category" style="background:rgba(255,255,255,0.03);padding:1.5rem;border-radius:6px;border:1px solid rgba(255,255,255,0.08);">
+         <img alt="Critical Infrastructure Protection" src="/assets/images/missions/critical-infrastructure.jpg" style="width:100%;height:110px;object-fit:cover;border-radius:4px;margin-bottom:0.75rem;"/>
+         <p class="one-league__students-category--text tc" style="font-weight:600;font-size:0.95rem;color:#fff;">
+          Critical Infrastructure Protection
+         </p>
+        </div>
+        <div class="one-league__students-category" style="background:rgba(255,255,255,0.03);padding:1.5rem;border-radius:6px;border:1px solid rgba(255,255,255,0.08);">
+         <img alt="Oil &amp; Gas Pipeline Inspection" src="/assets/gallery/ops-vtol-dam-takeoff.jpg" style="width:100%;height:110px;object-fit:cover;border-radius:4px;margin-bottom:0.75rem;"/>
+         <p class="one-league__students-category--text tc" style="font-weight:600;font-size:0.95rem;color:#fff;">
+          Oil &amp; Gas Pipeline Inspection
+         </p>
+        </div>
+        <div class="one-league__students-category" style="background:rgba(255,255,255,0.03);padding:1.5rem;border-radius:6px;border:1px solid rgba(255,255,255,0.08);">
+         <img alt="Mining &amp; Topographical Surveying" src="/assets/platforms/nsl-drone-capture-5.jpg" style="width:100%;height:110px;object-fit:cover;border-radius:4px;margin-bottom:0.75rem;"/>
+         <p class="one-league__students-category--text tc" style="font-weight:600;font-size:0.95rem;color:#fff;">
+          Mining &amp; Topographical Surveying
+         </p>
+        </div>
+        <div class="one-league__students-category" style="background:rgba(255,255,255,0.03);padding:1.5rem;border-radius:6px;border:1px solid rgba(255,255,255,0.08);">
+         <img alt="Intelligence, Surveillance &amp; Reconnaissance" src="/assets/images/missions/border-defense.jpg" style="width:100%;height:110px;object-fit:cover;border-radius:4px;margin-bottom:0.75rem;"/>
+         <p class="one-league__students-category--text tc" style="font-weight:600;font-size:0.95rem;color:#fff;">
+          Intelligence, Surveillance &amp; Reconnaissance
+         </p>
+        </div>
+        <div class="one-league__students-category" style="background:rgba(255,255,255,0.03);padding:1.5rem;border-radius:6px;border:1px solid rgba(255,255,255,0.08);">
+         <img alt="Environmental &amp; Perimeter Monitoring" src="/assets/gallery/ops-operator-vtol-scenic.jpg" style="width:100%;height:110px;object-fit:cover;border-radius:4px;margin-bottom:0.75rem;"/>
+         <p class="one-league__students-category--text tc" style="font-weight:600;font-size:0.95rem;color:#fff;">
+          Environmental &amp; Perimeter Monitoring
+         </p>
+        </div>
+        <div class="one-league__students-category" style="background:rgba(255,255,255,0.03);padding:1.5rem;border-radius:6px;border:1px solid rgba(255,255,255,0.08);">
+         <img alt="Aerodynamics &amp; Systems Engineering" src="/academy/assets/images/drone-parts.jpg" style="width:100%;height:110px;object-fit:cover;border-radius:4px;margin-bottom:0.75rem;"/>
+         <p class="one-league__students-category--text tc" style="font-weight:600;font-size:0.95rem;color:#fff;">
+          Aerodynamics &amp; Systems Engineering
+         </p>
+        </div>
+       </div>
+      </div>
+     </div>
+    </section>
+    <section class="one-league__faculty" id="faculty">
+     <div class="one-league__faculty-container">
+      <div>
+       <h3 class="one-league__faculty-header color-white tu">
+        Where Excellence Takes Flight
+       </h3>
+      </div>
+      <div class="one-league__faculty-member">
+       <img alt="Rob Austin" class="one-league__faculty-member--image" src="/academy/assets/images/NTI-120.jpg"/>
+       <div class="one-league__faculty-member--info">
+        <div class="one-league__faculty-member--box">
+         <h4 class="one-league__faculty-member--header color-white tu">
+          Ergonomically Designed Workstations &amp; Briefing
+         </h4>
+         <div class="one-league__faculty-member--line">
+         </div>
+        </div>
+        <p class="one-league__faculty-member--text color-white">
+         Our premium training facilities feature ergonomically designed workstations, interactive mission-planning and briefing systems, advanced flight simulation laboratories, and technology-enabled classrooms that foster immersive, hands-on learning.
+        </p>
+       </div>
+      </div>
+      <div class="one-league__faculty-member reverse">
+       <img alt="NATI trainees observing a live UAS flight" class="one-league__faculty-member--image" src="/academy/assets/images/nati-trainees-flight-observation.jpg"/>
+       <div class="one-league__faculty-member--info">
+        <div class="one-league__faculty-member--box">
+         <h4 class="one-league__faculty-member--header color-white tu">
+          Operational Standards of Leading Aviation Organisations
+         </h4>
+         <div class="one-league__faculty-member--line">
+         </div>
+        </div>
+        <p class="one-league__faculty-member--text color-white">
+         Every element of our training environment reflects our commitment to excellence, creating a focused and professional atmosphere inspired by the operational standards of leading military, commercial, and enterprise aviation organisations worldwide.
+        </p>
+       </div>
+      </div>
+     </div>
+    </section>
+    <div>
+     <section class="one-league__impact one-league__impact--desktop" id="manned">
+      <div class="one-league__impact-container">
+       <div class="one-league__impact-content">
+        <div class="one-league__impact-text">
+         <h2 class="one-league__impact-title">
+          Coming Soon: Manned Flight Training
+         </h2>
+         <p class="one-league__impact-intro">
+          Building on our strong foundation in enterprise UAS and advanced aerospace operations, anticipate the launching of our comprehensive manned flight training programmes.
+         </p>
+         <div class="one-league__impact-story">
+          <p class="one-league__impact-alumnus">
+           Comprehensive Civil &amp; Commercial Pilot Licences:
+           <br/>
+           Internationally Recognised Certifications Right Here in Nigeria
+          </p>
+          <div class="one-league__impact-achievement">
+           PPL • CPL •  ATPL
+           <br/>
+           MPL • MER • IR
+          </div>
+          <div class="one-league__impact-event">
+           PRIVATE PILOT • COMMERCIAL PILOT • AIRLINE TRANSPORT PILOT
+          </div>
+          <div class="one-league__impact-quote">
+           "Our programmes are designed to bridge the gap between unmanned aviation expertise and commercial flight operations, delivering world-class civil aviation training right here in Nigeria."
+           <div class="one-league__impact-attribution">
+            Nethawk Aviation Training Institute (NATI)
+           </div>
+          </div>
+         </div>
+        </div>
+       </div>
+      </div>
+     </section>
+    </div>
+    <section class="one-league__stats" id="stats">
+     <div class="one-league__stats-container">
+      <div class="one-league__stats-section one-league__stats-section--promotion">
+       <div class="one-league__stats-fill-animation">
+       </div>
+       <div class="one-league__stats-number">
+        0
+        <!-- -->
+        %
+       </div>
+       <div class="one-league__stats-text-content">
+        <span>
+         Rigorous Hands-On
+         <br/>
+         <strong>
+          UAS Flight Operations
+         </strong>
+         <br/>
+         &amp; Level-D Simulation Training
+        </span>
+       </div>
+      </div>
+      <div class="one-league__stats-section one-league__stats-section--salary">
+       <div class="one-league__stats-number">
+        +
+        <!-- -->
+        0
+        <!-- -->
+        %
+       </div>
+       <div class="one-league__stats-text-content">
+        Specialized Curricula for
+        <br/>
+        <strong>
+         Defence, Law Enforcement
+        </strong>
+        <br/>
+        &amp; Enterprise Sector Operators
+       </div>
+      </div>
+      <div class="one-league__stats-section one-league__stats-section--charts">
+       <div class="one-league__stats-pie-chart">
+        <div class="one-league__stats-pie">
+         <svg class="one-league__stats-pie-svg" preserveaspectratio="xMidYMid meet" viewbox="0 0 228 228">
+          <circle class="one-league__stats-pie-bg" cx="114" cy="114" fill="#000" r="60">
+          </circle>
+          <circle class="one-league__stats-pie-animated" cx="114" cy="114" fill="none" r="60" stroke="#4a4a4a" stroke-dasharray="376.99111843077515" stroke-dashoffset="376.99111843077515" stroke-width="108" transform="rotate(-90 114 114)">
+          </circle>
+          <circle cx="114" cy="114" fill="#4a4a4a" r="6">
+          </circle>
+         </svg>
+         <div class="one-league__stats-pie-percentage">
+          98%
+         </div>
+        </div>
+        <div class="one-league__stats-pie-label">
+         Aligned with International Aerospace Standards
+        </div>
+       </div>
+       <div class="one-league__stats-pie-chart">
+        <div class="one-league__stats-pie">
+         <svg class="one-league__stats-pie-svg" preserveaspectratio="xMidYMid meet" viewbox="0 0 228 228">
+          <circle class="one-league__stats-pie-bg" cx="114" cy="114" fill="#000" r="60">
+          </circle>
+          <circle class="one-league__stats-pie-animated" cx="114" cy="114" fill="none" r="60" stroke="#4a4a4a" stroke-dasharray="376.99111843077515" stroke-dashoffset="376.99111843077515" stroke-width="108" transform="rotate(-90 114 114)">
+          </circle>
+          <circle cx="114" cy="114" fill="#4a4a4a" r="6">
+          </circle>
+         </svg>
+         <div class="one-league__stats-pie-percentage">
+          98%
+         </div>
+        </div>
+        <div class="one-league__stats-pie-label">
+         Comprehensive Aviation Ground School Coverage
+        </div>
+       </div>
+       <div class="one-league__stats-pie-chart">
+        <div class="one-league__stats-pie">
+         <svg class="one-league__stats-pie-svg" preserveaspectratio="xMidYMid meet" viewbox="0 0 228 228">
+          <circle class="one-league__stats-pie-bg" cx="114" cy="114" fill="#000" r="60">
+          </circle>
+          <circle class="one-league__stats-pie-animated one-league__stats-pie-animated--full" cx="114" cy="114" fill="none" r="60" stroke="#4a4a4a" stroke-dasharray="376.99111843077515" stroke-dashoffset="376.99111843077515" stroke-width="108" transform="rotate(-90 114 114)">
+          </circle>
+          <circle cx="114" cy="114" fill="#4a4a4a" r="6">
+          </circle>
+         </svg>
+         <div class="one-league__stats-pie-percentage">
+          100%
+         </div>
+        </div>
+        <div class="one-league__stats-pie-label">
+         Command &amp; Control Software Integration
+        </div>
+       </div>
+      </div>
+     </div>
+    </section>
+    <div class="ol__apply_fob-infographic-section one-league__scholarship-infographic" id="mba-value-proposition">
+     <div class="ol__apply_fob-infographic-container">
+      <div class="nati-certs">
+       <h2 class="nati-certs__title">Certifications &amp; Licensing</h2>
+       <p class="nati-certs__intro">
+        NATI delivers training aligned with internationally recognized aviation best practices, equipping trainees with the knowledge and practical skills required to meet global industry standards and prepare for international certification pathways.
+       </p>
+       <div class="nati-certs__grid">
+        <img src="/academy/assets/images/certs/icao.png" alt="International Civil Aviation Organization (ICAO)"/>
+        <img src="/academy/assets/images/certs/easa.png" alt="European Union Aviation Safety Agency (EASA)"/>
+        <img src="/academy/assets/images/certs/ncaa.png" alt="Nigerian Civil Aviation Authority (NCAA)"/>
+        <img class="nati-certs__wide" src="/academy/assets/images/certs/nsib.png" alt="Nigerian Safety Investigation Bureau (NSIB)"/>
+       </div>
+      </div>
+      <style>
+       .nati-certs{max-width:1100px;margin:0 auto;padding:64px 24px;text-align:center}
+       .nati-certs__title{font-family:Arial,Helvetica,sans-serif;font-weight:700;color:#0a2fa8;font-size:clamp(28px,5vw,52px);line-height:1.1;margin:0 0 20px}
+       .nati-certs__intro{max-width:720px;margin:0 auto 40px;color:#0a2fa8;font-size:clamp(13px,1.4vw,15px);line-height:1.6}
+       .nati-certs__grid{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:4px;background:#fff}
+       .nati-certs__grid img{width:100%;height:100%;object-fit:cover;display:block;background:#0433a6}
+       .nati-certs__grid .nati-certs__wide{grid-column:1/-1;object-fit:contain}
+      </style>
+     </div>
+    </div>
+    <section class="one-league__scholarship one-league__scholarship--desktop" id="admissions">
+     <div class="one-league__scholarship-container">
+      <div class="one-league__scholarship-content">
+       <div class="one-league__scholarship-text">
+        <h2 class="one-league__scholarship-title">
+         Apply Now — Structured Intake Process
+        </h2>
+        <p class="one-league__scholarship-intro">
+         Getting into NATI is the first step toward an elite aviation career. We utilize a structured intake process to ensure every candidate is ready for the rigors of our flight programs.
+        </p>
+        <p class="one-league__scholarship-intro">
+         Follow the four-step admissions procedure below to initiate your enrollment:
+        </p>
+        <div class="one-league__scholarship-section" style="margin:1.5rem 0;padding-left:1rem;border-left:2px solid #38bdf8;">
+         <div class="one-league__scholarship-section-title" style="font-size:1.25rem;font-weight:700;color:#fff;">
+          Step 01: Application &amp; Inquiry
+         </div>
+         <div class="one-league__scholarship-section-text" style="font-size:0.95rem;line-height:1.6;color:#cbd5e0;margin-top:0.35rem;">
+          Candidates begin by submitting an application detailing their background, objectives, and preferred training track (e.g., Law Enforcement, Corporate Security, or Civilian Enterprise).
+         </div>
+        </div>
+        <div class="one-league__scholarship-section" style="margin:1.5rem 0;padding-left:1rem;border-left:2px solid #38bdf8;">
+         <div class="one-league__scholarship-section-title" style="font-size:1.25rem;font-weight:700;color:#fff;">
+          Step 02: Aptitude &amp; Baseline Screening
+         </div>
+         <div class="one-league__scholarship-section-text" style="font-size:0.95rem;line-height:1.6;color:#cbd5e0;margin-top:0.35rem;">
+          Our admissions team reviews applications and conducts a brief interview to gauge technical aptitude, situational awareness, and commitment to aviation safety standards.
+         </div>
+        </div>
+        <div class="one-league__scholarship-section" style="margin:1.5rem 0;padding-left:1rem;border-left:2px solid #38bdf8;">
+         <div class="one-league__scholarship-section-title" style="font-size:1.25rem;font-weight:700;color:#fff;">
+          Step 03: Clearance &amp; Documentation
+         </div>
+         <div class="one-league__scholarship-section-text" style="font-size:0.95rem;line-height:1.6;color:#cbd5e0;margin-top:0.35rem;">
+          Because our training involves critical airspace operations, candidates must complete standard background checks and submit basic aviation medical fitness confirmations.
+         </div>
+        </div>
+        <div class="one-league__scholarship-section" style="margin:1.5rem 0;padding-left:1rem;border-left:2px solid #38bdf8;">
+         <div class="one-league__scholarship-section-title" style="font-size:1.25rem;font-weight:700;color:#fff;">
+          Step 04: Enrollment &amp; Pre-Flight Briefing
+         </div>
+         <div class="one-league__scholarship-section-text" style="font-size:0.95rem;line-height:1.6;color:#cbd5e0;margin-top:0.35rem;">
+          Accepted candidates receive their comprehensive NATI syllabus, uniform requirements, and ground school preparation materials ahead of their day-one orientation.
+         </div>
+        </div>
+        <div class="one-league__scholarship-button-container" style="margin-top:2rem;">
+         <a class="Button_button-container__PBTxX" href="/cdn-cgi/l/email-protection#f697929b9f85859f999885b69893829e97819d85999a83829f999885d8998491" style="width:fit-content;display:inline-block;text-decoration:none;">
+          <div class="button transparent normal bordered" style="border:1px solid #fff;color:#fff;padding:12px 30px;letter-spacing:1.5px;font-size:0.9rem;">
+           SUBMIT APPLICATION INQUIRY
+          </div>
+         </a>
+        </div>
+        <div class="one-league__scholarship-disclaimer" style="margin-top:2rem;">
+         <p class="one-league__scholarship-disclaimer-text" style="font-size:0.9rem;color:#a0aec0;">
+          For agency, military, or enterprise cohort sponsorships, please contact
+          <a href="/cdn-cgi/l/email-protection#d8b9bcb5b1ababb1b7b6ab98b6bdacb0b9afb3abb7b4adacb1b7b6abf6b7aabf" style="color:#38bdf8;text-decoration:underline;">
+           <span class="__cf_email__" data-cfemail="5031343d392323393f3e23103e35243831273b233f3c2524393f3e237e3f2237">[email&#160;protected]</span>
+          </a>
+          directly.
+         </p>
+        </div>
+       </div>
+       <div class="one-league__scholarship-image">
+        <img alt="NATI trainee with enterprise UAS" class="one-league__scholarship-portrait" src="/academy/assets/images/nati-operator-vtol-preflight.jpg"/>
+       </div>
+      </div>
+     </div>
+    </section>
+    <div>
+     <section class="one-league__about" id="about-nati">
+      <div class="one-league__about-container">
+       <h2 class="one-league__about-header tu">
+        Discover NATI
+       </h2>
+       <div class="one-league__about-content">
+        <p class="one-league__about-text">
+         As a premier aviation training institution headquartered in Nigeria, Nethawk Aviation Training Institute (NATI) bridges the gap between traditional manned aviation and advanced Unmanned Aircraft Systems (UAS) training.
+        </p>
+        <div class="one-league__about-flex">
+         <div class="one-league__about-founder">
+          <img alt="NATI Flight Operations &amp; Training Facility" class="one-league__about-image" src="/academy/assets/images/nati-gcs-classroom.jpg" style="border-radius:4px;object-fit:cover;"/>
+          <p class="one-league__about-title tu bold m0" style="margin-top:0.75rem;">
+           Flight Operations &amp; Ground Lab
+          </p>
+          <p class="one-league__about-title tu last m0" style="color:#38bdf8;font-weight:600;">
+           NATI Training Centre
+          </p>
+         </div>
+         <div class="one-league__about-info">
+          <p class="one-league__about-text" style="font-size:1.1rem;line-height:1.7;color:#e2e8f0;">
+           Committed to excellence, innovation, and safety, NATI delivers world-class aviation education that aligns with internationally recognised aerospace standards while addressing Africa's evolving aviation and security needs.
+          </p>
+          <p class="one-league__about-text" style="font-size:1.05rem;line-height:1.7;color:#cbd5e0;">
+           Our programmes are designed to equip the next generation of aviation professionals with the technical expertise, operational competence, and leadership required to excel in both defence and commercial aviation. NATI provides specialised training for personnel from the Nigerian Armed Forces, intelligence, security, and law enforcement agencies, while also preparing enterprise UAS pilots to develop proficiency in diverse aviation career paths including critical infrastructure protection, oil and gas operations, aerial surveying, mapping, inspection, environmental monitoring, and other high-value commercial applications.
+          </p>
+          <p class="one-league__about-text mb0" style="font-size:1.05rem;line-height:1.7;color:#cbd5e0;">
+           With a strong emphasis on practical training, regulatory compliance, operational safety, and technological innovation, NATI serves as a centre of excellence for aviation education in Africa.
+          </p>
+         </div>
+        </div>
+       </div>
+      </div>
+     </section>
+    </div>
+    <footer class="one-league__footer">
+     <div class="one-league__footer-disclaimer order-1">
+      <a href="/academy/index.html" style="display:inline-block;margin-bottom:1.5rem;">
+       <img alt="NATI Logo" src="/academy/assets/images/logo-white.png" style="height:44px;max-width:200px;width:auto;object-fit:contain;"/>
+      </a>
+      <p style="font-size:0.92rem;line-height:1.65;color:#a0aec0;margin-bottom:1rem;">
+       Nethawk Aviation Training Institute (NATI) is a premier aviation training institution headquartered in Nigeria. Training delivered aligns with international aerospace standards and the Nigerian Safety Investigation Bureau (NSIB) framework.
+      </p>
+      <p style="font-size:0.88rem;line-height:1.6;color:#718096;margin-bottom:1rem;">
+       Bridging traditional manned aviation and advanced Unmanned Aircraft Systems (UAS) education across Africa.
+      </p>
+      <p style="font-size:0.82rem;color:#718096;margin:0;">
+       &copy; 2026 Nethawk Aviation Training Institute (NATI). All rights reserved.
+      </p>
+     </div>
+     <nav aria-label="Footer navigation" class="one-league__footer-nav order-2">
+      <div class="one-league__footer-column">
+       <div class="one-league__footer-title bold">
+        Programmes
+       </div>
+       <ul class="one-league__footer-list">
+        <li class="one-league__footer-link">
+         <a class="hover-underline" href="#ground-school">Aviation Ground School</a>
+        </li>
+        <li class="one-league__footer-link">
+         <a class="hover-underline" href="#course-architecture">Basic UAS Course (8 Wks)</a>
+        </li>
+        <li class="one-league__footer-link">
+         <a class="hover-underline" href="#course-architecture">Advanced UAS Operations</a>
+        </li>
+        <li class="one-league__footer-link">
+         <a class="hover-underline" href="#software-c2">Software &amp; C2 Integration</a>
+        </li>
+        <li class="one-league__footer-link">
+         <a class="hover-underline" href="#testimonials">Testimonials &amp; Reviews</a>
+        </li>
+        <li class="one-league__footer-link">
+         <a class="hover-underline" href="#fleet">Training Fleet &amp; Tech</a>
+        </li>
+        <li class="one-league__footer-link">
+         <a class="hover-underline" href="#manned">Manned Aviation (Coming Soon)</a>
+        </li>
+       </ul>
+      </div>
+      <div class="one-league__footer-column">
+       <div class="one-league__footer-title bold">
+        Contact &amp; Flight Ops
+       </div>
+       <ul class="one-league__footer-list" id="footer-contact">
+        <li class="one-league__footer-link">
+         <a class="hover-underline" href="/cdn-cgi/l/email-protection#80e1e4ede9f3f3e9efeef3c0eee5f4e8e1f7ebf3efecf5f4e9efeef3aeeff2e7" style="color:#38bdf8;font-weight:600;">
+          <span class="__cf_email__" data-cfemail="3a5b5e57534949535554497a545f4e525b4d514955564f4e535554491455485d">[email&#160;protected]</span>
+         </a>
+        </li>
+        <li class="one-league__footer-link">
+         <a class="hover-underline" href="/cdn-cgi/l/email-protection#472e292128072922332f26302c34282b32332e28293469283520">
+          <span class="__cf_email__" data-cfemail="8de4e3ebe2cde3e8f9e5ecfae6fee2e1f8f9e4e2e3fea3e2ffea">[email&#160;protected]</span>
+         </a>
+        </li>
+        <li class="one-league__footer-link">
+         Headquartered in Nigeria • Operational Flight Centers
+        </li>
+        <li class="one-league__footer-link">
+         Office Hours: Mon &ndash; Fri 08:00 &ndash; 17:00 WAT
+        </li>
+        <li class="one-league__footer-link">
+         Official Portal: www.nethawksolutions.org
+        </li>
+        <li class="one-league__footer-link" style="margin-top:1rem;display:flex;gap:1.25rem;">
+         <a class="hover-underline" href="/privacy/" style="font-size:0.82rem;color:#718096;">Privacy Policy</a>
+         <a class="hover-underline" href="/terms/" style="font-size:0.82rem;color:#718096;">Terms of Service</a>
+        </li>
+       </ul>
+      </div>
+     </nav>
+     <div class="one-league__footer-last-column order-3">
+      <div class="one-league__footer-title bold">
+       Admissions &amp; Updates
+      </div>
+      <div class="one-league__footer-text" style="color:#a0aec0;font-size:0.9rem;line-height:1.6;margin-bottom:1.25rem;">
+       Receive official updates on flight schedules, cohort admissions, and aerospace research from NATI:
+      </div>
+      <div class="one-league__footer-icons" style="display:flex;gap:1rem;margin-bottom:1.5rem;">
+       <a href="https://www.linkedin.com/company/nethawk-solutions" target="_blank" rel="noopener noreferrer" title="LinkedIn">
+        <img alt="LinkedIn" class="one-league__footer-icon" src="/academy/assets/oneleague/linkedin-logo.png" style="width:24px;height:24px;opacity:0.8;"/>
+       </a>
+      </div>
+      <div class="one-league__footer-button">
+       <a class="button__transparent button__transparent-white tu" href="#admissions" style="display:inline-block;border:1px solid #38bdf8;color:#38bdf8;padding:12px 28px;text-decoration:none;font-size:0.85rem;letter-spacing:2px;font-weight:700;transition:all 0.3s;border-radius:3px;">
+        APPLY NOW
+       </a>
+      </div>
+     </div>
+    </footer>
+   </main>
+  </div>
+  <script data-cfasync="false" src="/cdn-cgi/scripts/5c5dd728/cloudflare-static/email-decode.min.js"></script><script>
+   // Header navigation: buttons carrying data-scroll-to smoothly scroll to their section
+    const menuToggle = document.querySelector('.nati-menu-toggle');
+    const navigation = document.getElementById('academy-navigation');
+    function closeMenu() {
+      menuToggle.setAttribute('aria-expanded', 'false');
+      navigation.classList.remove('is-open');
+    }
+    menuToggle.addEventListener('click', () => {
+      const open = menuToggle.getAttribute('aria-expanded') !== 'true';
+      menuToggle.setAttribute('aria-expanded', String(open));
+      navigation.classList.toggle('is-open', open);
+    });
+    document.addEventListener('keydown', (event) => {
+      if (event.key === 'Escape' && menuToggle.getAttribute('aria-expanded') === 'true') {
+        closeMenu();
+        menuToggle.focus();
+      }
+    });
+    document.addEventListener('click', (e) => {
+      const btn = e.target.closest('[data-scroll-to]');
+      if (!btn) return;
+      const reduce = window.matchMedia('(prefers-reduced-motion: reduce)').matches;
+      const section = document.querySelector(btn.dataset.scrollTo);
+      const wasOpen = menuToggle.getAttribute('aria-expanded') === 'true';
+      closeMenu();
+      section?.scrollIntoView({ behavior: reduce ? 'auto' : 'smooth' });
+      if (wasOpen && section) {
+        section.setAttribute('tabindex', '-1');
+        section.focus({ preventScroll: true });
+      }
+    });
+
+    const curriculumLayout = window.matchMedia('(min-width: 968px)');
+    function setCurriculumLayout() {
+      document.querySelectorAll('.nati-curriculum').forEach((course) => {
+        course.open = curriculumLayout.matches;
+      });
+    }
+    setCurriculumLayout();
+    curriculumLayout.addEventListener('change', setCurriculumLayout);
+
+    function addPlaybackControl(root, start, stop, label) {
+      const motion = window.matchMedia('(prefers-reduced-motion: reduce)');
+      const button = document.createElement('button');
+      button.type = 'button';
+      button.className = 'nati-playback';
+      let paused = motion.matches;
+      function update() {
+        button.textContent = (paused ? 'Play ' : 'Pause ') + label;
+        button.setAttribute('aria-pressed', String(paused));
+        stop();
+        if (!paused && !root.matches(':hover') && !root.contains(document.activeElement)) start();
+      }
+      button.addEventListener('click', () => { paused = !paused; update(); });
+      motion.addEventListener('change', () => { paused = motion.matches; update(); });
+      root.addEventListener('mouseenter', stop);
+      root.addEventListener('mouseleave', update);
+      root.addEventListener('focusin', stop);
+      root.addEventListener('focusout', () => requestAnimationFrame(update));
+      root.appendChild(button);
+      update();
+      return () => !paused && !root.matches(':hover') && !root.contains(document.activeElement);
+    }
+
+   // Hero Slider Carousel Interactions
+    (function initSlider() {
+      const slider = document.querySelector('.one-league__splash .slider');
+      const dots = document.querySelectorAll('.one-league__splash .control-dots .dot');
+      const prevBtn = document.querySelector('.one-league__splash .control-prev');
+      const nextBtn = document.querySelector('.one-league__splash .control-next');
+      const slides = document.querySelectorAll('.one-league__splash .slider .slide');
+      
+      let currentIndex = 0; // Default to the Nati_hero1 slide
+      const GLIDE = 'transform 1s ease-in-out';      // quick swipe between slides
+      const HOLD = 8000;                             // each photo stays still for 8s
+      const JUMP = 'transform 0.6s ease-in-out';    // manual dot/arrow navigation
+
+      // Seamless loop: a clone of the last slide sits before the first, so gliding
+      // left-to-right past slide 0 lands on the clone, then snaps to the real last slide.
+      if (slider && slides.length > 1) {
+        const clone = slides[slides.length - 1].cloneNode(true);
+        clone.classList.remove('selected');
+        clone.setAttribute('aria-hidden', 'true');
+        clone.inert = true;
+        slider.insertBefore(clone, slider.firstChild);
+        // Remove the gaps between slides so the strip reads as one image band
+        slider.querySelectorAll('.slide').forEach((s) => { s.style.padding = '0'; });
+      }
+
+      function moveTo(pos, transition) {
+        if (!slider) return;
+        slider.style.transition = transition || 'none';
+        slider.style.transform = `translate3d(-${pos * 100}%, 0, 0)`;
+      }
+
+      function markSelected() {
+        dots.forEach((dot, idx) => dot.classList.toggle('selected', idx === currentIndex));
+        slides.forEach((slide, idx) => {
+          slide.classList.toggle('selected', idx === currentIndex);
+          slide.inert = idx !== currentIndex;
+        });
+        const status = slider.closest('.carousel-slider').querySelector('.carousel-status');
+        if (status) status.textContent = (currentIndex + 1) + ' of ' + slides.length;
+      }
+
+      // Position of a real slide in the strip (clone occupies position 0)
+      const posOf = (i) => i + 1;
+
+      function glideNext() {
+        if (currentIndex === 0) {
+          // Glide onto the clone; the transitionend handler snaps to the real last slide
+          currentIndex = slides.length - 1;
+          onClone = true;
+          moveTo(0, GLIDE);
+        } else {
+          currentIndex -= 1;
+          moveTo(posOf(currentIndex), GLIDE);
+        }
+        markSelected();
+      }
+
+      let canPlay = () => false;
+      let paused = false;
+      let onClone = false;
+      let timer = null;
+      // Hold the current photo still, then swipe to the next one
+      const reduceMotion = window.matchMedia('(prefers-reduced-motion: reduce)').matches;
+      function schedule() {
+        clearTimeout(timer);
+        if (!canPlay()) return;
+        timer = setTimeout(glideNext, HOLD);
+      }
+      if (slider) {
+        slider.addEventListener('transitionend', (e) => {
+          if (e.target !== slider || e.propertyName !== 'transform') return;
+          // Arrived on the clone: jump invisibly to the identical real slide
+          if (onClone) {
+            onClone = false;
+            moveTo(posOf(currentIndex));
+            void slider.offsetWidth;
+          }
+          if (!paused) schedule();
+        });
+      }
+
+      function goTo(index) {
+        paused = true;
+        onClone = false;
+        currentIndex = (index + slides.length) % slides.length;
+        moveTo(posOf(currentIndex), reduceMotion ? null : JUMP);
+        markSelected();
+        // Resume the automatic slideshow after the normal hold
+        clearTimeout(timer);
+        paused = false;
+        schedule();
+      }
+
+      // Start on the Nati_hero1 slide, hold, then advance
+      moveTo(posOf(currentIndex));
+      markSelected();
+      canPlay = addPlaybackControl(
+        slider.closest('.carousel-root'), schedule, () => clearTimeout(timer), 'hero slideshow'
+      );
+      schedule();
+
+      dots.forEach((dot, idx) => {
+        dot.addEventListener('click', () => goTo(idx));
+        dot.addEventListener('keydown', (event) => {
+          if (event.key === 'Enter' || event.key === ' ') {
+            event.preventDefault();
+            goTo(idx);
+          }
+        });
+      });
+      if (prevBtn) prevBtn.addEventListener('click', () => goTo(currentIndex - 1));
+      if (nextBtn) nextBtn.addEventListener('click', () => goTo(currentIndex + 1));
+    })();
+
+    // Operational Applications slideshow: shows 3 cards (2 tablet, 1 phone), slides one card every 4s, loops seamlessly
+    (function initAppsCarousel() {
+      const box = document.querySelector('#student-disciplines .one-league__students-container');
+      if (!box) return;
+      const cards = [...box.querySelectorAll(':scope > .one-league__students-category')];
+      if (cards.length < 2) return;
+      const track = document.createElement('div');
+      track.className = 'nati-apps-track';
+      cards.forEach((c) => track.appendChild(c));
+      // Clone the first three so the loop wraps without a visible jump
+      cards.slice(0, 3).forEach((c) => {
+        const k = c.cloneNode(true);
+        k.setAttribute('aria-hidden', 'true');
+        track.appendChild(k);
+      });
+      box.appendChild(track);
+      box.classList.add('nati-apps-carousel');
+
+      let idx = 0;
+      const step = () => cards[0].getBoundingClientRect().width + parseFloat(getComputedStyle(track).columnGap || 20);
+      let place = (animate) => {
+        track.style.transition = animate && !window.matchMedia('(prefers-reduced-motion: reduce)').matches ? 'transform 0.9s ease-in-out' : 'none';
+        track.style.transform = `translate3d(-${idx * step()}px, 0, 0)`;
+      };
+      // Dot indicators (one per card) under the slideshow; click to jump
+      const dotsWrap = document.createElement('div');
+      dotsWrap.className = 'nati-apps-dots';
+      const dots = cards.map((_, i) => {
+        const d = document.createElement('button');
+        d.type = 'button';
+        d.setAttribute('aria-label', `Show card ${i + 1}`);
+        d.addEventListener('click', () => { idx = i; place(true); });
+        dotsWrap.appendChild(d);
+        return d;
+      });
+      box.after(dotsWrap);
+      const syncDots = () => dots.forEach((d, i) => d.classList.toggle('active', i === idx % cards.length));
+      const basePlace = place;
+      place = (animate) => { basePlace(animate); syncDots(); };
+
+      track.addEventListener('transitionend', (e) => {
+        if (e.target !== track) return;
+        if (idx >= cards.length) { idx = 0; place(false); void track.offsetWidth; }
+      });
+      const tick = () => {
+        if (idx >= cards.length) { idx = 0; place(false); void track.offsetWidth; }
+        idx += 1;
+        place(true);
+      };
+      let timer;
+      addPlaybackControl(box.parentElement,
+        () => { timer = setInterval(tick, 4000); },
+        () => clearInterval(timer), 'applications slideshow');
+      window.addEventListener('resize', () => place(false));
+      place(false);
+    })();
+    // Stats counter animation
+    (function initStatsAnimation() {
+      const promoNumber = document.querySelector('.one-league__stats-section--promotion .one-league__stats-number');
+      const salaryNumber = document.querySelector('.one-league__stats-section--salary .one-league__stats-number');
+      let animated = false;
+
+      function runAnimation() {
+        if (animated) return;
+        const statsSec = document.getElementById('stats');
+        if (!statsSec) return;
+        const rect = statsSec.getBoundingClientRect();
+        if (rect.top <= window.innerHeight * 0.85) {
+          animated = true;
+          let p = 0;
+          const pTimer = setInterval(() => {
+            p += 2;
+            if (p >= 83) {
+              p = 83;
+              clearInterval(pTimer);
+            }
+            if (promoNumber) promoNumber.textContent = p + '%';
+          }, 25);
+
+          let s = 0;
+          const sTimer = setInterval(() => {
+            s += 2;
+            if (s >= 67) {
+              s = 67;
+              clearInterval(sTimer);
+            }
+            if (salaryNumber) salaryNumber.textContent = '+' + s + '%';
+          }, 30);
+
+          // Animate circles
+          const circles = document.querySelectorAll('.one-league__stats-pie-animated');
+          circles.forEach((c, idx) => {
+            const offsets = [7.54, 7.54, 0]; // 98%, 98%, 100%
+            c.style.transition = 'stroke-dashoffset 1.5s ease-out';
+            c.style.strokeDashoffset = offsets[idx];
+          });
+        }
+      }
+
+      window.addEventListener('scroll', runAnimation);
+      runAnimation();
+    })();
+
+    // Testimonials Carousel Slideshow
+    (function initTestimonialsCarousel() {
+      const root = document.getElementById('testimonials-slider-root');
+      const track = document.getElementById('testimonials-slider-track');
+      const dots = document.querySelectorAll('#testimonials-dots .dot');
+      const status = document.getElementById('testimonials-status');
+      const prevBtn = document.getElementById('testim-prev');
+      const nextBtn = document.getElementById('testim-next');
+
+      if (!track) return;
+      const slides = track.querySelectorAll('.slide');
+      const total = slides.length;
+      if (total === 0) return;
+
+      let current = 0;
+      let timer = null;
+      let canPlay = () => false;
+
+      function goToSlide(idx) {
+        current = (idx + total) % total;
+        track.style.transform = 'translate3d(-' + (current * 100) + '%, 0, 0)';
+
+        slides.forEach((slide, i) => {
+          if (i === current) {
+            slide.classList.add('selected', 'active');
+          } else {
+            slide.classList.remove('selected', 'active');
+          }
+        });
+
+        dots.forEach((dot, i) => {
+          dot.setAttribute('aria-current', String(i === current));
+          if (i === current) {
+            dot.classList.add('selected');
+          } else {
+            dot.classList.remove('selected');
+          }
+        });
+
+        if (status) {
+          status.textContent = (current + 1) + ' of ' + total;
+        }
+      }
+
+      function startAutoPlay() {
+        stopAutoPlay();
+        if (!canPlay()) return;
+        timer = setInterval(() => {
+          goToSlide(current + 1);
+        }, 6000);
+      }
+
+      function stopAutoPlay() {
+        if (timer) {
+          clearInterval(timer);
+          timer = null;
+        }
+      }
+
+      dots.forEach((dot, i) => {
+        dot.addEventListener('click', () => {
+          goToSlide(i);
+          startAutoPlay();
+        });
+      });
+
+      if (prevBtn) {
+        prevBtn.addEventListener('click', () => {
+          goToSlide(current - 1);
+          startAutoPlay();
+        });
+      }
+
+      if (nextBtn) {
+        nextBtn.addEventListener('click', () => {
+          goToSlide(current + 1);
+          startAutoPlay();
+        });
+      }
+
+      if (root) {
+        canPlay = addPlaybackControl(root, startAutoPlay, stopAutoPlay, 'testimonials');
+
+        // Touch swipe support for mobile
+        let startX = 0;
+        let endX = 0;
+        root.addEventListener('touchstart', (e) => {
+          stopAutoPlay();
+          startX = e.touches[0].clientX;
+          endX = startX;
+        }, { passive: true });
+
+        root.addEventListener('touchmove', (e) => {
+          endX = e.touches[0].clientX;
+        }, { passive: true });
+
+        root.addEventListener('touchend', () => {
+          const diff = startX - endX;
+          if (Math.abs(diff) > 40) {
+            if (diff > 0) {
+              goToSlide(current + 1);
+            } else {
+              goToSlide(current - 1);
+            }
+          }
+          startAutoPlay();
+        });
+      }
+
+      // Initialize
+      goToSlide(0);
+      startAutoPlay();
+    })();
+  </script>
+ </body>
+</html>

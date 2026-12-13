@@ -1,0 +1,186 @@
+/* Light editorial surfaces for the standalone Academy page. Photo panels retain their overlays. */
+html, body.one-league, main.one-league { background: #fff !important; color: #002039; }
+:is(.one-league__welcome, .one-league__programs, .curriculum-container, .bppe-container, .one-league__students, .one-league__scholarship, .one-league__about, .one-league__c2-section) {
+  background-color: #fff !important;
+  color: #002039 !important;
+}
+:is(.one-league__welcome, .one-league__programs, .curriculum-container, .bppe-container, .one-league__students, .one-league__scholarship, .one-league__about, .one-league__c2-section) :is(h2,h3,h4,p,li,.title,.text,.mba-flow-name,.mba-flow-label) {
+  color: #002039 !important;
+}
+:is(.one-league__mentors-card, .one-league__c2-card, .one-league__stats-section--promotion, .one-league__stats-section--charts) {
+  background: #E9EDF4 !important;
+  border-color: #bfccd5 !important;
+}
+:is(.one-league__mentors-card, .one-league__c2-card, .one-league__stats-section--promotion, .one-league__stats-section--charts) :is(h2,h3,h4,p) { color: #002039 !important; }
+.one-league__header-app-bar, .one-league__footer { background: #002039 !important; color: #fff !important; }
+
+/* Nested panels need the same light surface as their section. */
+.one-league__programs-banner,
+.curriculum-container .text-container {
+  background: #fff !important;
+  color: #002039 !important;
+}
+.one-league__programs .one-league__programs-banner {
+  padding-block: clamp(2rem, 4vw, 3.5rem);
+}
+.one-league__mentors-card-content { background: #E9EDF4 !important; }
+.one-league__c2-card-tag {
+  color: #005a80 !important;
+  font-size: .875rem !important;
+}
+.one-league__stats-section--promotion :is(.one-league__stats-number, span, strong),
+.one-league__stats-pie-label { color: #002039 !important; }
+.one-league__stats-pie-label { font-size: 1rem !important; }
+.one-league__footer p { color: #b8c9d8 !important; }
+body.one-league .curriculum-container .Button_button-container__PBTxX .button {
+  color: #002039 !important;
+  border-color: #002039 !important;
+  white-space: normal;
+  text-align: center;
+}
+body.one-league .curriculum-container .Button_button-container__PBTxX .button:hover,
+body.one-league .curriculum-container a:focus-visible .button {
+  background: #002039 !important;
+  color: #fff !important;
+}
+.nati-curriculum summary {
+  padding: 12px 0;
+  cursor: pointer;
+  color: #002039;
+  font-size: 1rem;
+  text-decoration: underline;
+  text-underline-offset: 4px;
+}
+.nati-curriculum-body { padding-top: 16px; }
+.nati-curriculum-body ul { padding-left: 24px; }
+.nati-curriculum-body li { margin-bottom: 10px; line-height: 1.6; }
+.nati-curriculum-body .subtext { color: #002039 !important; }
+
+body.one-league,
+body.one-league main p:not(.eif-title, .eif-subtitle),
+body.one-league .one-league__footer-text,
+body.one-league .one-league__footer-link {
+  font-family: 'Poppins', system-ui, sans-serif !important;
+}
+
+body.one-league :is(h1, h2, h3, h4, .eif-title) {
+  font-family: 'Agdasima', Impact, sans-serif !important;
+}
+
+body.one-league .one-league__header-app-bar button {
+  font-family: system-ui, -apple-system, 'Segoe UI', Roboto, Arial, sans-serif !important;
+}
+
+body.one-league .one-league__footer :is(.one-league__footer-link, .one-league__footer-text) {
+  font-size: 15px !important;
+  line-height: 1.6;
+}
+
+/* Body copy in programme descriptions, faculty bios and admissions. */
+body.one-league main :is(
+  .mba-description p,
+  .curriculum-container .text-container > .text,
+  .one-league__c2-card p,
+  .one-league__mentors-card--text,
+  .one-league__scholarship-section-text
+) {
+  font-size: clamp(1.0625rem, calc(.9375rem + .35vw), 1.25rem) !important;
+  line-height: 1.65;
+}
+
+/* Keep the admissions panel consistent with its light section. */
+.one-league__scholarship-text {
+  background: #fff !important;
+}
+.one-league__scholarship-section-title,
+.one-league__scholarship-section-text {
+  color: #002039 !important;
+}
+#admissions .button {
+  color: #002039 !important;
+  border-color: #002039 !important;
+}
+#admissions a { color: #005a80 !important; }
+[id] { scroll-margin-top: 90px; }
+.nati-menu-toggle { display: none; }
+.nati-playback,
+.nati-menu-toggle {
+  padding: 10px 14px;
+  border: 1px solid currentColor;
+  border-radius: 3px;
+  background: #002039;
+  color: #fff;
+  font: inherit;
+  cursor: pointer;
+}
+.nati-playback { display: block; margin: 16px auto; }
+.one-league__splash > .carousel-root { position: relative; }
+.one-league__splash > .carousel-root > .nati-playback {
+  position: absolute;
+  right: 16px;
+  bottom: 48px;
+  z-index: 5;
+}
+#testimonials-dots > li { display: inline; }
+#testimonials-dots {
+  position: static !important;
+  margin: 20px 0 !important;
+  transform: none !important;
+}
+#testimonials-dots .dot,
+#student-disciplines .nati-apps-dots button {
+  width: 44px !important;
+  height: 44px !important;
+  padding: 0 !important;
+  margin: 0 !important;
+  border: 0 !important;
+  background: transparent !important;
+  opacity: 1 !important;
+  transform: none !important;
+  display: inline-flex !important;
+  align-items: center;
+  justify-content: center;
+}
+#testimonials-dots .dot::before,
+#student-disciplines .nati-apps-dots button::before {
+  content: '';
+  display: block;
+  width: 10px;
+  height: 10px;
+  border: 2px solid #005a80;
+  border-radius: 50%;
+  background: #fff;
+  opacity: 1;
+  box-sizing: border-box;
+}
+#testimonials-dots .dot.selected::before,
+#student-disciplines .nati-apps-dots button.active::before { background: #005a80; }
+#student-disciplines .nati-apps-dots { gap: 0; flex-wrap: wrap; }
+:is(a, button, summary, [role="button"]):focus-visible {
+  outline: 3px solid #0084b8;
+  outline-offset: 4px;
+}
+@media (max-width: 992px) {
+  .nati-menu-toggle { display: block; margin-left: auto; }
+  #academy-navigation.is-open {
+    display: block !important;
+    position: absolute;
+    top: 100%;
+    left: 0;
+    right: 0;
+    background: #002039;
+    padding: 16px;
+    max-height: calc(100dvh - 90px);
+    overflow-y: auto;
+  }
+  #academy-navigation > div { display: flex; flex-direction: column; align-items: stretch; }
+  #academy-navigation button { min-height: 44px; text-align: left; }
+}
+@media (prefers-reduced-motion: reduce) {
+  html, body { scroll-behavior: auto !important; }
+  body.one-league #testimonials-slider-track { transition: none !important; }
+  *, *::before, *::after {
+    animation: none !important;
+    transition-duration: 0s !important;
+  }
+}
